@@ -3,6 +3,7 @@
 ## Agenda
 1. Get to know each other
 1. Decide communication channels
+1. Decide meeting time
 
 ## Meeting Details
 
@@ -26,7 +27,7 @@
 
 ## Meeting Notes
 * Everyone introduced himself/herself. 
-* Meeting was decided as Monday at 19.00.
+* Meeting date and time was decided as Monday at 19.00.
 * We decided on the types and colors of tags in issues. Some necessary labels were added.
 * Communication channels were decided.
 
@@ -39,4 +40,4 @@
 | Everyone | Study git as a version management system | 23.00, 16.02.2019 |
 | Melih Demir | Create Communication Plan | 23.00, 15.02.2019 |
 | Fahri Can Şanlı | Create communication environments: Slack, Google Drive.. | 23.00, 15.02.2019 |
-| Yavuz Demir |  Modify the readme part of your repository to describe the general nature | 23.00, 15.02.2019 |
+| Yavuz Demir |  Modify the readme part of our repository to describe the general nature | 23.00, 15.02.2019 |
