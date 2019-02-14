@@ -1,8 +1,8 @@
 # Meeting 1
 
 ## Agenda
+1. Get to know each other
 1. asd
-2. asd
 
 
 ## Meeting Details
