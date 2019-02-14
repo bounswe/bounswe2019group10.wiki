@@ -28,7 +28,7 @@
 ## Meeting Notes
 * Everyone introduced himself/herself. 
 * Meeting date and time was decided as Monday at 19.00.
-* We decided on the types and colors of tags in issues. Some necessary labels were added.
+* We discussed about the types and colors of tags in issues. Some necessary labels were added.
 * Communication channels were decided.
 
 ## Action Items
@@ -41,3 +41,7 @@
 | Melih Demir | Create Communication Plan | 23.00, 15.02.2019 |
 | Fahri Can Şanlı | Create communication environments: Slack, Google Drive.. | 23.00, 15.02.2019 |
 | Yavuz Demir |  Modify the readme part of our repository to describe the general nature | 23.00, 15.02.2019 |
+| Nevzat Ersoy | Create home page | 23.00, 16.02.2019 |
+| Sümeyra Yılmaz | Create survey for the next meeting dates | 23.00, 16.02.2019 |
+| Hasan Basri Balaban, Emre Yılmaz | Create issue labels | 23.00, 16.02.2019 |
+| Murat Buldu, İsmet Sarı, Kaan Dura | Create and edit GitHub repositories research report | 23.00, 16.02.2019 |
