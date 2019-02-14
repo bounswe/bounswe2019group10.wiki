@@ -2,18 +2,27 @@
 
 ## Agenda
 1. asd
-1. asd
+2. asd
 
-## Meeting Details
 
-### Attendees
+## Meeting Details
+
+| | |
+|-|-|
+| Meeting Time | - |
+| Location | - |
+| Note Taker | - |
+
+### Attendees
+
 
 ## Meeting Notes
 
-## Action Items
+
+## Action Items
 
 | Person      | Action Item | Deadline   |
 |-------------|-------------|------------|
-| Murat Buldu | Lazım       | 12.123.123 |
-|             |             |            |
-|             |             |            |
+| Everyone | Prepare Personal Effort Documentation | 23.00, 16.02.2019 |
+| Everyone | Explore GitHub repositories to discover | 23.00, 16.02.2019 |
+| Everyone | Study git as a version management system | 23.00, 16.02.2019 |
