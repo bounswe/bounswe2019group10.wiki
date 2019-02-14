@@ -1,5 +1,5 @@
 ## Meetings Notes
-[Meeting 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-1---14.02.2019)
+* [Meeting 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-1---14.02.2019)
 
 ## Group Members
 
