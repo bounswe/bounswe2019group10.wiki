@@ -2,32 +2,33 @@
 
 ## Agenda
 1. Get to know each other
-1. 
-
+1. Decide communication channels
 
 ## Meeting Details
 
 | | |
 |-|-|
-| Meeting Time | - |
-| Location | - |
-| Note Taker | - |
+| Meeting Time | 16.30 - 17.30 |
+| Location | CMPE Student Lounge |
+| Note Taker | Murat Buldu |
 
 ### Attendees
-* [Yavuz Demir](https://github.com/bounswe/bounswe2019group10/wiki/yavuzdemir)
-* [Murat Buldu](https://github.com/bounswe/bounswe2019group10/wiki/muratbuldu)
-* [Fahri Can Şanlı](https://github.com/bounswe/bounswe2019group10/wiki/fahricansanli)
-* [Hasan Basri Balaban](https://github.com/bounswe/bounswe2019group10/wiki/hasanbasribalaban)
-* [Abdurrahman Emre Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/abdurrahmanemreyilmaz)
-* [Melih Demir](https://github.com/bounswe/bounswe2019group10/wiki/melihdemir)
-* [Nevzat Ersoy](https://github.com/bounswe/bounswe2019group10/wiki/nevzatersoy)
-* [Sümeyra Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/sumeyrayilmaz)
-* [İsmet Sarı](https://github.com/bounswe/bounswe2019group10/wiki/ismetsari)
-* [Kaan Dura](https://github.com/bounswe/bounswe2019group10/wiki/kaandura)
+* [x] [Yavuz Demir](https://github.com/bounswe/bounswe2019group10/wiki/yavuzdemir)
+* [x] [Murat Buldu](https://github.com/bounswe/bounswe2019group10/wiki/muratbuldu)
+* [x] [Fahri Can Şanlı](https://github.com/bounswe/bounswe2019group10/wiki/fahricansanli)
+* [x] [Hasan Basri Balaban](https://github.com/bounswe/bounswe2019group10/wiki/hasanbasribalaban)
+* [x] [Abdurrahman Emre Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/abdurrahmanemreyilmaz)
+* [x] [Melih Demir](https://github.com/bounswe/bounswe2019group10/wiki/melihdemir)
+* [x] [Nevzat Ersoy](https://github.com/bounswe/bounswe2019group10/wiki/nevzatersoy)
+* [x] [Sümeyra Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/sumeyrayilmaz)
+* [x] [İsmet Sarı](https://github.com/bounswe/bounswe2019group10/wiki/ismetsari)
+* [x] [Kaan Dura](https://github.com/bounswe/bounswe2019group10/wiki/kaandura)
 
 ## Meeting Notes
-* Status labels are added to  and Decide on the types and colors of tags.
-* 
+* Everyone introduced himself/herself. 
+* Meeting was decided as Monday at 19.00.
+* We decided on the types and colors of tags in issues. Some necessary labels were added.
+* Communication channels were decided.
 
 ## Action Items
 
@@ -39,4 +40,3 @@
 | Melih Demir | Create Communication Plan | 23.00, 15.02.2019 |
 | Fahri Can Şanlı | Create communication environments: Slack, Google Drive.. | 23.00, 15.02.2019 |
 | Yavuz Demir |  Modify the readme part of your repository to describe the general nature | 23.00, 15.02.2019 |
-
