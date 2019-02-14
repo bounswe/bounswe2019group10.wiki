@@ -1,7 +1,7 @@
 ##Communication Plan
 
 | Audience | Where | Purpose | When |
-|-------------|-------------|------------|
+|-------------|-------------|------------|-------------|
 | Everyone | Github | Keeping track of overall progress | Anytime |
 | Everyone | Whatsapp | Being able to communicate in a fast fashion | Anytime |
 | Everyone | Slack | Keeping group members up to date | Anytime |
