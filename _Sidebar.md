@@ -13,3 +13,6 @@
 * [Sümeyra Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/sumeyrayilmaz)
 * [İsmet Sarı](https://github.com/bounswe/bounswe2019group10/wiki/ismetsari)
 * [Kaan Dura](https://github.com/bounswe/bounswe2019group10/wiki/kaandura)
+
+## Project Plan
+* [Communication Plan](https://github.com/bounswe/bounswe2019group10/wiki/Communication-Plan)
