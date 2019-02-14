@@ -1,5 +1,3 @@
-##Communication Plan
-
 | Audience | Where | Purpose | When |
 |-------------|-------------|------------|-------------|
 | Everyone | Github | Keeping track of overall progress | Anytime |
