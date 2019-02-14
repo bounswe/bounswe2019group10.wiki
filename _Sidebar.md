@@ -5,3 +5,4 @@
 
 * [Yavuz Demir](https://github.com/bounswe/bounswe2019group10/wiki/yavuzDemir21)
 * [Murat Buldu](https://github.com/bounswe/bounswe2019group10/wiki/muratbuldu)
+* [Fahri Can Şanlı](https://github.com/bounswe/bounswe2019group10/wiki/fahricansanli)
