@@ -16,3 +16,7 @@
 
 ## Project Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group10/wiki/Communication-Plan)
+
+## Research
+* [Git Research](https://github.com/bounswe/bounswe2019group10/wiki/Git-Research)
+
