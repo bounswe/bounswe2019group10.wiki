@@ -1,2 +1,2 @@
 # What is GitHub
-GitHub is a tool that every person in software development industry must be aware of its properties
+GitHub is a tool that every person in software development industry must be aware of its properties like repository hosting service for Git that also has a web-based graphical interface and keeping the track of what the users are working on
