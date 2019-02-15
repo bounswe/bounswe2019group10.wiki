@@ -24,7 +24,7 @@
 
 
 ### Contact:
-[Github].
+[Github]\n
 [Linkedin]
 [Mail]
 
