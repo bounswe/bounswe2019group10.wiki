@@ -4,7 +4,6 @@ GitHub is a tool that every person in software development industry must be awar
 # What are the main advantages of using GitHub?
 1. it is free
 if your project is open source it is easy to get contribute and feedback about your project
-2. advertising
-Today many companies search GitHub profiles to select engineers so if you are suitable for a company you will highly likely get the job without job application
-3. Great appearance
-Github
+2. GitHub advertises you even you do nothing. Today many companies search GitHub profiles to select engineers so if you are suitable for a company you will highly likely get the job without job application
+3. GitHub has a great appearance. It has a text editor that perceive many programming languages and it make your uploaded code looks perfect.
+4. If you are working on a project and you must need help with software development. GitHub is the largest community that many people in software development industry can visit profile and take an idea or replicate uploaded codes for their project without making any payment.
