@@ -1,5 +1,5 @@
 ### Education
- *Computer Engineering, Boğaziçi University (2015 – 2020)
+ ..*Computer Engineering, Boğaziçi University (2015 – 2020)
 
 ### Computer Skills and Programming Languages
  *Java, C++, Python
