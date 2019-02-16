@@ -1,2 +1,2 @@
-* Welcome to my personal page.
+Welcome to my personal page.
 My name is ismet sarı I am the youngest and inexperienced person of group 10. However nobody can underestimate my passion and willingness to make make contribution to project which my teammates and I do
