@@ -1,2 +1,2 @@
-Welcome to my personal page.
+Welcome to my personal page.                                                                                     
 My name is ismet sarı I am the youngest and the most inexperienced person of group 10. However nobody can underestimate my passion and willingness to make make contribution to project which my teammates and I do. I started my this exciting journey at Boğaziçi University in 2016.
