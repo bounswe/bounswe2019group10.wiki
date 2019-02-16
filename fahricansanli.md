@@ -26,6 +26,6 @@ To learn more about me, you can read the following parts.
 * German (Beginner)
 
 ## Contact
-* [Personal Effort Document](https://docs.google.com/document/d/1GGKkBs03Y56MJhY7nCXv2ET4bNbB2v8ZXWytj9gCJPg/edit?usp=sharing)
+* [Personal Effort Document](https://docs.google.com/document/d/1of4RXTI-nG3CvVGm7oXzKLzXbLiRKFeqQ0WfKwwofqc/edit?usp=sharing)
 * [Github](https://github.com/fahricansanli)
 * [Linkedin](https://www.linkedin.com/in/fahri-can-%C5%9Fanl%C4%B1-79b533137/)
