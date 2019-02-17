@@ -26,6 +26,13 @@ A collection of full-stack resources for programmers which designed by [Charles-
 
 -_Hasan Basri Balaban_
 
+##[uppy](https://github.com/transloadit/uppy)
+Uppy is a sleek, modular JavaScript file uploader that integrates with any application.
+* The README.md file is well desinged and the issues and the labels are sufficient and functional.
+* Does not have a wiki page.
+
+-_Sumeyra Yilmaz_
+
 
 ## [Bootstrap](https://github.com/twbs/bootstrap)
 Bootstrap is is the most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
