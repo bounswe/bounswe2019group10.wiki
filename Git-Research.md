@@ -10,4 +10,7 @@ if your project is open source it is easy to get contribute and feedback about y
 5. GitHub keeps track of your codes that you make some changes on so you can find the old version of your project.
 
 # Why should one use GitHub ?
-GitHub is the portfolio for programmers. Companies loves programmers that invest themself in the community. Not only GitHub is the most popular place for code community, but it is an open door to learn and contribute. Even if GitHub is open source based, the code quality is higher than intra-company code. Everyone can review it and give its own modifications so you get to learn really good coding standard. 
+GitHub is the portfolio for programmers. Companies loves programmers that invest themself in the community. Not only GitHub is the most popular place for code community, but it is an open door to learn and contribute. Even if GitHub is open source based, the code quality is higher than intra-company code. Everyone can review it and give its own modifications so you get to learn really good coding standard.
+
+# Bootstrap
+ 
