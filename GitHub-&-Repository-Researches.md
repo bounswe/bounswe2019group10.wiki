@@ -14,8 +14,22 @@ if your project is open source it is easy to get contribute and feedback about y
 ## Why should one use GitHub ?
 GitHub is the portfolio for programmers. Companies loves programmers that invest themself in the community. Not only GitHub is the most popular place for code community, but it is an open door to learn and contribute. Even if GitHub is open source based, the code quality is higher than intra-company code. Everyone can review it and give its own modifications so you get to learn really good coding standard.
 
-# Non-Boun Repos
+# Repository Researches
 
-# [Bootstrap](https://github.com/twbs/bootstrap)
+## [Professional Programming](https://github.com/charlax/professional-programming)
+> Give me six hours to chop down a tree and I will spend the first four sharpening the axe. (Abraham Lincoln)
+
+A collection of full-stack resources for programmers which designed by [Charles-Axel Dein](https://github.com/charlax).
+* It has a really well-designed README.md file
+* It contains really important content for professional developer like "Must Read Books".
+* It doesn't have a wiki page and there are no issues since this is most like a library type repository.
+
+-_Hasan Basri Balaban_
+
+
+
+
+
+
+## [Bootstrap](https://github.com/twbs/bootstrap)
 Bootstrap is is the most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
- 
