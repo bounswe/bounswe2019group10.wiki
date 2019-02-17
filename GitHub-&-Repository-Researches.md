@@ -27,9 +27,5 @@ A collection of full-stack resources for programmers which designed by [Charles-
 -_Hasan Basri Balaban_
 
 
-
-
-
-
 ## [Bootstrap](https://github.com/twbs/bootstrap)
 Bootstrap is is the most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.
