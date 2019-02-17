@@ -45,11 +45,11 @@ Bootstrap is is the most popular HTML, CSS, and JavaScript framework for develop
 ## [Leon](https://github.com/leon-ai/leon)
 Leon is an open-source personal assistant who can live on your server.
 
-# Pros
+### Pros
 * The design of README.md file is very attractive.
 * It is very well explained how to install and use it.
 
-# Cons
+### Cons
 * Does not have sufficient issues and labels
 
 -_Fahri Can Sanli_
