@@ -1,3 +1,3 @@
 # _Personal Introduction_
-> Hi my name is Hasan Basri Balaban
-Im a student
+
+Hi :) My name is Hasan Basri Balaban. I am a junior Computer Engineering student at > Bogazici University
