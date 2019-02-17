@@ -39,4 +39,5 @@ Bootstrap is is the most popular HTML, CSS, and JavaScript framework for develop
 * The README.md file is well organized.
 * Issue management is great, there are almost 18000 closed issues.
 * Does not have a wiki page.
+
 -_Kaan Dura_
