@@ -60,3 +60,12 @@ Vasu7052 is place for those who started learning programming in java. It has man
 * I personally used it so I vouch for it.
 
 -_Ismet Sarı_
+
+## [JupyterLab](https://github.com/jupyterlab/jupyterlab)
+JupyterLab is the next-generation web-based user interface for Project Jupyter.
+* The README.md file is well organised and well partitioned, very usable.
+* Does have a wiki page(but very little).
+
+-_Nevzat Ersoy_
+
+
