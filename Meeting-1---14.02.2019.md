@@ -7,7 +7,6 @@
 
 ## Meeting Details
 
-| | |
 |-|-|
 | Meeting Time | 16.30 - 17.30 |
 | Location | CMPE Student Lounge |
