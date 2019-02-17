@@ -70,9 +70,15 @@ JupyterLab is the next-generation web-based user interface for Project Jupyter.
 
 ## [PixiJS](https://github.com/pixijs/pixi.js)
 PixiJS is a library which allows you to create many graphical UI designs without knowing prior knowledge on canvas or WebGL.
-* In it's EREADME.md file one can find a basic usage example, which is good for starting a new library.
+* In it's README.md file one can find a basic usage example, which is good for starting a new library.
 * It contains a very good wiki page and also they have their own web page [PixiJs](http://www.pixijs.com)
 * I am now using this library in my project at work so I definitely recommend this library.
 
 -_Yavuz Demir_
   
+## [RxPY](https://github.com/ReactiveX/RxPY)
+RxPy is an asynchronous programming library for python using observer pattern.
+* Read.me file contains a good tutorial. 
+* Rx is also available for other languages like Java and Js.
+
+-_Murat Buldu_
