@@ -53,3 +53,10 @@ Leon is an open-source personal assistant who can live on your server.
 * Does not have sufficient issues and labels
 
 -_Fahri Can Sanli_
+
+## [Vasu7052](https://github.com/Vasu7052/Data-Structures-And-Algorithms)
+Vasu7052 is place for those who started learning programming in java. It has many kinds of sorting and data-structure algorithm.                                                                                         
+* It has perfectly organized README.md file so that you can see whether or not there is the algorithm you are searching.
+* I personally used it so I vouch for it.
+
+-_Ismet Sarı_
