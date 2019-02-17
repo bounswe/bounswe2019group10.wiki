@@ -18,5 +18,5 @@
 * [Communication Plan](https://github.com/bounswe/bounswe2019group10/wiki/Communication-Plan)
 
 ## Documents
-* [GitHub and Repository Researches](https://github.com/bounswe/bounswe2019group10/wiki/Git-Research)
+* [GitHub and Repository Researches](https://github.com/bounswe/bounswe2019group10/wiki/GitHub-&-Repository-Researches)
 
