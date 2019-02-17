@@ -26,7 +26,7 @@ A collection of full-stack resources for programmers which designed by [Charles-
 
 -_Hasan Basri Balaban_
 
-##[uppy](https://github.com/transloadit/uppy)
+## [uppy](https://github.com/transloadit/uppy)
 Uppy is a sleek, modular JavaScript file uploader that integrates with any application.
 * The README.md file is well desinged and the issues and the labels are sufficient and functional.
 * Does not have a wiki page.
