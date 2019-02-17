@@ -33,4 +33,4 @@
 
 [Github]: https://github.com/sumeyra-yilmaz-2015400129
 [Linkedin]: https://www.linkedin.com/in/sumeyra-yilmaz/
-[Mail]: sumeyra.yilmaz577@gmail.com  
+[Mail]: mailto:sumeyra.yilmaz577@gmail.com  
