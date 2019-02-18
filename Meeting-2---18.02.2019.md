@@ -34,18 +34,16 @@
 * We checked some other similar projects to get insights about the project
 * Pointed out some primary questions to ask our customer for our project
 * We determined which labels are missing and talked about adding some of them
+* We discussed how to communicate with our customer
 
 ## Action Items
 
 | Person      | Action Item | Deadline   |
 |-------------|-------------|------------|
-| Everyone | Read the project description in detail | 23.00, 20.02.2019 |
-| Everyone | Contribute to the questions | 23.00, 23.02.2019 |
-| Hasan Basri Balaban | Update issue labels | 23.00, 23.02.2019 |
-| Melih Demir | Create Communication Plan | 23.00, 15.02.2019 |
-| Fahri Can Şanlı | Create communication environments: Slack, Google Drive.. | 23.00, 15.02.2019 |
-| Yavuz Demir |  Modify the readme part of our repository to describe the general nature | 23.00, 15.02.2019 |
-| Nevzat Ersoy | Create home page | 23.00, 16.02.2019 |
-| Sümeyra Yılmaz | Create survey for the next meeting dates | 23.00, 16.02.2019 |
-| Hasan Basri Balaban, Emre Yılmaz | Create issue labels | 23.00, 16.02.2019 |
-| Murat Buldu, İsmet Sarı, Kaan Dura | Create and edit GitHub repositories research report | 23.00, 16.02.2019 |
+| Everyone | Reading the project description in detail | 23.00, 20.02.2019 |
+| Everyone | Contributing to the questions | 23.00, 21.02.2019 |
+| Hasan Basri Balaban | Updating issue labels | 23.00, 24.02.2019 |
+| Kaan Dura, Murat Buldu, İsmet Sarı | Writing the questions | 23.00, 21.02.2019 |
+| Yavuz Demir, Abdurrahman Emre Yılmaz, Melih Demir | Determining the requirements of the project | 23.00, 23.02.2019 |
+| Sümeyra Yılmaz, Fahri Can Şanlı | Communicating with the customer | 23.00, 23.02.2019 |
+| Nevzat Ersoy | Creating and editing the requirement page  | 23.00, 24.02.2019 |
