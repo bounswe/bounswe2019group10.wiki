@@ -4,7 +4,8 @@
 1. Review of last week
 1. Discussion about adding more labels
 1. Discussion about the requirements of the project
-1. 
+1. Discussion about questions
+1. Discussion about team name
 1. Decide next meeting time
 
 ## Meeting Details
@@ -28,18 +29,19 @@
 * [x] [Kaan Dura](https://github.com/bounswe/bounswe2019group10/wiki/kaandura)
 
 ## Meeting Notes
-* Discussion about questions 
-* Meeting date and time was decided as Monday at 19.00.
-* We discussed about the types and colors of tags in issues. Some necessary labels were added.
-* Communication channels were decided.
+* Talked about deciding the team name all together
+* Discussed project description to prevent any misunderstanding
+* We checked some other similar projects to get insights about the project
+* Pointed out some primary questions to ask our customer for our project
+* We determined which labels are missing and talked about adding some of them
 
 ## Action Items
 
 | Person      | Action Item | Deadline   |
 |-------------|-------------|------------|
-| Everyone | Prepare Personal Effort Documentation | 23.00, 16.02.2019 |
-| Everyone | Explore GitHub repositories to discover | 23.00, 16.02.2019 |
-| Everyone | Study git as a version management system | 23.00, 16.02.2019 |
+| Everyone | Read the project description in detail | 23.00, 20.02.2019 |
+| Everyone | Contribute to the questions | 23.00, 23.02.2019 |
+| Hasan Basri Balaban | Update issue labels | 23.00, 23.02.2019 |
 | Melih Demir | Create Communication Plan | 23.00, 15.02.2019 |
 | Fahri Can Şanlı | Create communication environments: Slack, Google Drive.. | 23.00, 15.02.2019 |
 | Yavuz Demir |  Modify the readme part of our repository to describe the general nature | 23.00, 15.02.2019 |
