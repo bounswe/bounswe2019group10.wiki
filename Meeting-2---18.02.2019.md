@@ -1,4 +1,4 @@
-# Meeting 1
+# Meeting 2
 
 ## Agenda
 1. Review of last week
