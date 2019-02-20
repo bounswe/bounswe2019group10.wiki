@@ -1,5 +1,5 @@
 ## Functional Requirements
-* ### **1. User Requirements**
+* ### 1. User Requirements
     * **1.1 Guest Users**
         * 1.1.1.  Guest users shall be able to sign up anytime in the site.
         * 1.1.2.  Guest users shall see a tutorial on each language.
