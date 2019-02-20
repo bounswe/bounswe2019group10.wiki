@@ -8,6 +8,8 @@
     * **1.2 Admin Users**
         * 1.2.1.
     * **1.3 Registered Users**
-        * 1.3.1. Expert Users
-        * 1.3.2. Student Users 
+        * 1.3.1. **Expert Users**
+            * 1.3.1.1.
+        * 1.3.2. **Student Users** 
+            * 1.3.2.1.
 ## Non-Functional Requirements
