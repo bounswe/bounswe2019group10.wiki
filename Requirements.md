@@ -4,7 +4,7 @@
         * 1.1.1.  Guest users shall be able to sign up anytime in the site.
         * 1.1.2.  Guest users shall be able to see a tutorial on each language.
         * 1.1.3.  Guest users shall be able to view experts home pages.
-        * 1.1.4.  Guest users shall be able to see options to sync with Linkedn, Facebook, etc.
+        * 1.1.4.  Guest users shall be able to see options to sync with Linkedin, Facebook, etc.
         * 1.1.5.  Guest users shall be able to use search mechanism. 
     * **1.2 Admin Users**
         * 1.2.1.  Admin users shall be able to block or remove any registered user.
@@ -17,5 +17,105 @@
             * 1.3.1.3. Expert users shall be able to seen on the search. 
             * 1.3.1.4. Expert users shall be able to contribute new materials to the site.
         * 1.3.2. **Student Users** 
-            * 1.3.2.1. Student users shall be able to 
+            * 1.3.2.1. Student users shall be able to
+* ### 1. User Requirements
+<ul>
+<details>
+<summary><strong>1.1. User Types</strong></summary>
+
+* **1.1.1 Guest Users**
+  * **1.1.1.1.**  Guest users shall be able to sign up anytime in the site.
+  * **1.1.1.2.**  Guest users shall be able to see a tutorial on each language.
+  * **1.1.1.3.**  Guest users shall be able to view experts' home pages.
+  * **1.1.1.4.**  Guest users shall be able to see options to sync with Linkedin, Facebook, etc.
+  * **1.1.1.5.**  Guest users shall be able to use search mechanism.
+  * **1.1.1.6.**  Guest users shall not be able to start to learn a language.
+  * **1.1.1.7.**  Guest users shall not post any comments. 
+  * **1.1.1.8.**  Guest users shall not recommend learning material to be added.
+ 
+* **1.1.2 Admin Users**
+  * **1.1.2.1.**  Admin users shall be able to block or remove any registered user.
+  * **1.1.2.2.**  Admin users shall be able to view messages between any users.
+  * **1.1.2.3.**  Admin users shall be able to view any student user's progress.
+ 
+* **1.1.3 Registered Users**
+  * **1.1.3.1. Expert Users**
+    * **1.1.3.1.1.** Expert users shall be able to view student users' learning progress.
+    * **1.1.3.1.2.** Expert users shall be able to seen on the search. 
+    * **1.1.3.1.3.** Expert users shall be able to learn new languages like student users. 
+    * **1.1.3.1.4.** Expert users shall post comments to writing materials that they receive from student users.
+
+  * **1.1.3.2. Student Users** 
+     * **1.1.3.2.1.** Student users shall be able to learn multiple languages simultaneously.
+     * **1.1.3.2.2.** Student users shall be able to post comments for expert users.
+     * **1.1.3.2.3.** Student users shall be able to use lower level materials.
+
+</details>
+<br>
+
+<details>
+<summary><strong>1.2. Authentication</strong></summary>
+
+* **1.2.1. Sign Up**
+  * **1.2.1.1** The users shall be able to sign up anytime.
+  * **1.2.1.2** The users shall sign up by providing a unique username, an appropriate password and a valid email.
+  * **1.2.1.3** The users shall be able to sign up via Facebook.
+
+* **1.2.2. Sign In**
+  * **1.2.2.1** The users shall be able to sign in anytime by using username-password pair or email-password pair they provided when registering.
+  * **1.2.1.3** The users shall be able to sign in via Facebook if they signed up via Facebook.
+
+</details>
+<br>
+
+<details>
+<summary><strong>1.3. Profile</strong></summary>
+
+* **1.3.1. Personal Information**
+  * **1.3.1.1** The users shall have a profile page.
+  * **1.3.1.2** The users shall complete the profile by providing necessary informations such as name, surname.
+  * **1.3.1.3** The users shall be able to load a profile picture.
+
+* **1.3.2. Language Dashboard**
+  * **1.3.2.1** The users shall be able to add new languages to learn.
+  * **1.3.2.2** The users shall be able to check his/her progress on each language he/she started to learn.
+  * **1.3.2.3** The users shall be able to stop learning a language.
+
+* **1.3.3. Settings**
+  * **1.3.3.1** The users shall be able to change notifications preferences.
+  * **1.3.3.2** The users shall be able to change their passwords.
+  * **1.3.3.3** The users shall be able to delete their accounts permanently.
+
+</details>
+<br>
+
+<details>
+<summary><strong>1.4. Communication</strong></summary>
+<br>
+
+* **1.4.1.** The users shall be able to send messages each other.
+* **1.4.2.** The users shall get notifications when they get a message from other users if they have chosen to get notifications.
+* **1.4.3.** The users shall be able to block other users if they don't want to receive messages from them.
+
+</details>
+<br>
+
+<details>
+<summary><strong>1.5. Recommendation and Contribution</strong></summary>
+
+* **1.5.1. Expert Users**
+  * **1.5.1.1** The expert users shall be able to add new learning materials to the website.
+  * **1.5.1.2** The expert users shall be able to approve student users' requests to add new learning materials.
+  * **1.5.1.3** The expert users shall be able to decline student users' requests to add new learning materials.
+
+* **1.5.2. Student Users**
+  * **1.5.2.1** The student users shall be able to recommend new learning materials to the website.
+  * **1.5.2.2** The expert users shall take consent from a expert user of related language to add new learning materials.
+  * **1.5.2.3** The expert users shall be able to sent request to multiple expert users for any recommendation.
+
+</details>
+<br>
+
+</ul>
+
 ## Non-Functional Requirements
