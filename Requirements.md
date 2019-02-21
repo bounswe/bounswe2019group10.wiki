@@ -48,7 +48,9 @@
   * **1.1.3.2. Student Users** 
      * **1.1.3.2.1.** Student users shall be able to learn multiple languages simultaneously.
      * **1.1.3.2.2.** Student users shall be able to post comments for expert users.
-     * **1.1.3.2.3.** Student users shall be able to use lower level materials.
+     * **1.1.3.2.3.** Student users shall be able to use both his/her level and lower level materials.
+     * **1.1.3.2.3.** Student users shall be able to see his/her learning process.
+
 
 </details>
 <br>
@@ -110,8 +112,8 @@
 
 * **1.5.2. Student Users**
   * **1.5.2.1** The student users shall be able to recommend new learning materials to the website.
-  * **1.5.2.2** The expert users shall take consent from a expert user of related language to add new learning materials.
-  * **1.5.2.3** The expert users shall be able to sent request to multiple expert users for any recommendation.
+  * **1.5.2.2** The student users shall take consent from a expert user of related language to add new learning materials.
+  * **1.5.2.3** The student users shall be able to sent request to multiple expert users for any recommendation.
 
 </details>
 <br>
