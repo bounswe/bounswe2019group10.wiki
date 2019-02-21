@@ -44,13 +44,17 @@
     * **1.1.3.1.2.** Expert users shall be able to seen on the search. 
     * **1.1.3.1.3.** Expert users shall be able to learn new languages like student users. 
     * **1.1.3.1.4.** Expert users shall post comments to writing materials that they receive from student users.
+    * **1.1.3.1.5.** Expert users shall be able to annotate writing exercises.
 
   * **1.1.3.2. Student Users** 
-     * **1.1.3.2.1.** Student users shall be able to learn multiple languages simultaneously.
-     * **1.1.3.2.2.** Student users shall be able to post comments for expert users.
-     * **1.1.3.2.3.** Student users shall be able to use both his/her level and lower level materials.
-     * **1.1.3.2.3.** Student users shall be able to see his/her learning process.
-
+     * **1.1.3.2.1.** Student users shall be able to select a language to learn.
+     * **1.1.3.2.2.** Student users shall be able to learn multiple languages simultaneously.
+     * **1.1.3.2.3.** Student users shall be able to choose the expert for the writing exercises.
+     * **1.1.3.2.4.** Student users shall be able to use both his/her level and lower level materials.
+     * **1.1.3.2.5.** Student users shall be able to see his/her learning process.
+     * **1.1.3.2.6.** Student users shall be able to search the content.
+     * **1.1.3.2.7.** Student users shall be able to annotate writing exercises.
+     * **1.1.3.2.8.** Student users shall be able to post comments for expert users.
 
 </details>
 <br>
@@ -65,7 +69,7 @@
 
 * **1.2.2. Sign In**
   * **1.2.2.1** The users shall be able to sign in anytime by using username-password pair or email-password pair they provided when registering.
-  * **1.2.1.3** The users shall be able to sign in via Facebook if they signed up via Facebook.
+  * **1.2.1.2** The users shall be able to sign in via Facebook if they signed up via Facebook.
 
 </details>
 <br>
@@ -75,7 +79,7 @@
 
 * **1.3.1. Personal Information**
   * **1.3.1.1** The users shall have a profile page.
-  * **1.3.1.2** The users shall complete the profile by providing necessary informations such as name, surname.
+  * **1.3.1.2** The users shall complete the profile by providing necessary informations such as name, surname and contact information.
   * **1.3.1.3** The users shall be able to load a profile picture.
 
 * **1.3.2. Language Dashboard**
