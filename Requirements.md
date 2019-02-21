@@ -124,4 +124,47 @@
 
 </ul>
 
+* ### 2. System Requirements
+<ul>
+
+<details>
+<summary><strong>2.1. Search</strong></summary>
+
+
+</details>
+<br>
+
+<details>
+<summary><strong>2.2. Recommendation</strong></summary>
+
+</details>
+<br>
+
+<details>
+<summary><strong>2.3. Annotation</strong></summary> 
+
+</details>
+<br>
+
+<details>
+<summary><strong>2.4. Rating</strong></summary>
+
+</details>
+<br>
+
+<details>
+<summary><strong>2.5. Account</strong></summary>
+
+</details>
+<br>
+
+<details>
+<summary><strong>2.6. Material</strong></summary>
+
+</details>
+<br>
+
+
+</ul>
+
 ## Non-Functional Requirements
