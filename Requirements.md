@@ -129,7 +129,10 @@
 
 <details>
 <summary><strong>2.1. Search</strong></summary>
+<br>
 
+* **2.1.1.** System shall be able to be searched through keywords and show the related content.
+* **2.1.2.** System shall be able to be searched by topic, type, difficulty and scope, and show the related content.
 
 </details>
 <br>
