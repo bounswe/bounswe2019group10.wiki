@@ -192,17 +192,24 @@
 </ul>
 
 ## Non-Functional Requirements
+* ### 1. Availability
+    * **1.1 The system shall have a Web application that supports:**
+        * 1.1.1.  Chrome browser version 63 and up.
+        * 1.1.2.  Firefox browser version 58 and up.
+        * 1.1.3.  Opera browser version 50 and up.
+    * **1.1 The system shall have a Web application that supports:**
 
-  <h3><strong>1. Availability</strong></h3> 
-  <details>
-  <summary><strong>1.1. The system shall have a Web application that supports:</strong></summary>
-  <br>
+* ### 2. Security
+    * **2.1 The system shall protect user passwords in a database using SHA-256 encryption.**
+    * **2.2 The system shall block sources that send more than 5 requests per second, to prevent DDoS attacks.**
+    * **2.3 The system shall check user queries against SQL injection attacks.**
+    * **2.4 User account email shall be unique.**
+    * **2.5 User account password shall be valid.**
 
-   * **1.1.1.** Chrome browser version 63 and up
-   * **1.1.2.** Firefox browser version 58 and up 
-   * **1.1.3.** Opera browser version 50 and up
+* ### 3. Scalability
+    * **3.1 The system should handle at least 5000 online registered users at any time.**
 
-</details>
-<br>
-<summary><strong>1.2. The system shall have an Android application that supports version 5.0 Android Lollipop and later (used by 89.9% of Android Users according to February 24, 2019, Android Dashboard).</strong></summary>
-
+* ### 4. Reliability
+    * **4.1 The database shall be backed up daily and weekly.**
+    * **4.2 The system should have monthly maintenance period of 3 hours.**
+    * **4.3 The system shall recover fully from a crash in at most 24 hours.**
