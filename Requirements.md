@@ -204,5 +204,5 @@
 
 </details>
 <br>
-<summary><strong>1.2. The system shall have an Android application that supports version 5.0 Android Lollipop and later (used by 89.9% of Android Users according to February 5, 2018, Android Dashboard).</strong></summary>
+<summary><strong>1.2. The system shall have an Android application that supports version 5.0 Android Lollipop and later (used by 89.9% of Android Users according to February 24, 2019, Android Dashboard).</strong></summary>
 
