@@ -139,30 +139,51 @@
 
 <details>
 <summary><strong>2.2. Recommendation</strong></summary>
+<br>
+
+* **2.2.1.** System shall recommend experts based on the level of the learner and scope of the specific writing content. 
 
 </details>
 <br>
 
 <details>
 <summary><strong>2.3. Annotation</strong></summary> 
+<br>
+
+* **2.3.1.** System shall support the W3C Web Annotation Data Model. 
+* **2.3.2.** System shall provide image and text formatted annotation by users.
 
 </details>
 <br>
 
 <details>
-<summary><strong>2.4. Rating</strong></summary>
+<summary><strong>2.4. Rating and Comment</strong></summary>
+<br>
+
+* **2.4.1.** System shall provide a rating and comment system for users.
+* **2.4.2.** Ranking system shall include basic subjects such as timing. 
 
 </details>
 <br>
 
 <details>
 <summary><strong>2.5. Account</strong></summary>
+<br>
+
+* **2.5.1.** System shall have contact information of user.
+* **2.5.2.** System shall hide the user information to guest users.
+* **2.5.3.** System shall hide the user information to signed users if the information sharing is not allowed by the user.
+
 
 </details>
 <br>
 
 <details>
-<summary><strong>2.6. Material</strong></summary>
+<summary><strong>2.6. Learning Material</strong></summary>
+<br>
+
+* **2.6.1.** System shall have learning materials for every language and level.
+* **2.6.2.** System shall have a mechanism to let learners to upload new learning materials to system with permission of an expert.
 
 </details>
 <br>
