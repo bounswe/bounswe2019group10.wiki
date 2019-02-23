@@ -192,3 +192,14 @@
 </ul>
 
 ## Non-Functional Requirements
+
+1. Availability
+1.1. The system shall have a Web application that supports:
+
+1.1.1. Chrome browser version 63 and up
+
+1.1.2. Firefox browser version 58 and up
+
+1.1.3. Opera browser version 50 and up
+
+1.2. The system shall have an Android application that supports version 5.0 Android Lollipop and later (used by 89.9% of Android Users according to February 5, 2018, Android Dashboard).
