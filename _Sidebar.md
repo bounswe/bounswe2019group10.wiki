@@ -1,5 +1,6 @@
 ## Project
 * [Requirements](https://github.com/bounswe/bounswe2019group10/wiki/Requirements)
+* [Questions](https://github.com/bounswe/bounswe2019group10/wiki/Questions)
 
 ## Meetings Notes
 * [Customer Meetings](https://github.com/bounswe/bounswe2019group10/wiki/Customer-Meetings)
