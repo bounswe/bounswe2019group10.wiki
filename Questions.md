@@ -15,4 +15,3 @@
 1. Should there be any speaking tests?
 1. What kind of tags should be used for searching mechanism?
 1. Should there be only one user rating system or more?
-1. 
