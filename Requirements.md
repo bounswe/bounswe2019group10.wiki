@@ -1,24 +1,5 @@
 ## Functional Requirements
 * ### 1. User Requirements
-    * **1.1 Guest Users**
-        * 1.1.1.  Guest users shall be able to sign up anytime in the site.
-        * 1.1.2.  Guest users shall be able to see a tutorial on each language.
-        * 1.1.3.  Guest users shall be able to view experts home pages.
-        * 1.1.4.  Guest users shall be able to see options to sync with Linkedin, Facebook, etc.
-        * 1.1.5.  Guest users shall be able to use search mechanism. 
-    * **1.2 Admin Users**
-        * 1.2.1.  Admin users shall be able to block or remove any registered user.
-        * 1.2.2.  Admin users shall be able to view messages between any users.
-        * 1.2.3.  Admin users shall be able to view any student users progress. 
-    * **1.3 Registered Users**
-        * 1.3.1. **Expert Users**
-            * 1.3.1.1. Expert users shall be able to view student users learning progress.
-            * 1.3.1.2. Expert users shall be able to communicate between each other and also between student users.
-            * 1.3.1.3. Expert users shall be able to seen on the search. 
-            * 1.3.1.4. Expert users shall be able to contribute new materials to the site.
-        * 1.3.2. **Student Users** 
-            * 1.3.2.1. Student users shall be able to
-* ### 1. User Requirements
 <ul>
 <details>
 <summary><strong>1.1. User Types</strong></summary>
@@ -192,24 +173,50 @@
 </ul>
 
 ## Non-Functional Requirements
-* ### 1. Availability
-    * **1.1 The system shall have a Web application that supports:**
-        * 1.1.1.  Chrome browser version 63 and up.
-        * 1.1.2.  Firefox browser version 58 and up.
-        * 1.1.3.  Opera browser version 50 and up.
-    * **1.1 The system shall have a Web application that supports:**
+<ul>
+<details>
+<summary><strong>1. Availability</strong></summary>
+<br>
 
-* ### 2. Security
-    * **2.1 The system shall protect user passwords in a database using SHA-256 encryption.**
-    * **2.2 The system shall block sources that send more than 5 requests per second, to prevent DDoS attacks.**
-    * **2.3 The system shall check user queries against SQL injection attacks.**
-    * **2.4 User account email shall be unique.**
-    * **2.5 User account password shall be valid.**
+* **1.1 The system shall have a Web application that supports:**
+  * 1.1.1.  Chrome browser version 63 and up.
+  * 1.1.2.  Firefox browser version 58 and up.
+  * 1.1.3.  Opera browser version 50 and up.
 
-* ### 3. Scalability
-    * **3.1 The system should handle at least 5000 online registered users at any time.**
+</details>
+<br>
 
-* ### 4. Reliability
-    * **4.1 The database shall be backed up daily and weekly.**
-    * **4.2 The system should have monthly maintenance period of 3 hours.**
-    * **4.3 The system shall recover fully from a crash in at most 24 hours.**
+<details>
+<summary><strong>2. Security</strong></summary>
+<br>
+
+* **2.1** The system shall protect user passwords in a database using SHA-256 encryption.
+* **2.2** The system shall block sources that send more than 5 requests per second, to prevent DDoS attacks.
+* **2.3** The system shall check user queries against SQL injection attacks.
+* **2.4** User account email shall be unique.
+* **2.5** User account password shall be valid.
+
+</details>
+<br>
+
+<details>
+<summary><strong>3. Scalability</strong></summary>
+<br>
+
+* **3.1** The system should handle at least 5000 online registered users at any time.
+
+</details>
+<br>
+
+<details>
+<summary><strong>4. Reliability</strong></summary>
+<br>
+
+* **4.1** The database shall be backed up daily and weekly.
+* **4.2** The system should have monthly maintenance period of 3 hours.
+* **4.3** The system shall recover fully from a crash in at most 24 hours.
+
+</details>
+<br>
+
+</ul>
