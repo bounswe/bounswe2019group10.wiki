@@ -1,6 +1,7 @@
 ## :computer: Project
 * [Requirements](https://github.com/bounswe/bounswe2019group10/wiki/Requirements)
 * [Questions](https://github.com/bounswe/bounswe2019group10/wiki/Questions)
+* [User Scenarios and Mockups](https://github.com/bounswe/bounswe2019group10/wiki/User-Scenarios-and-Mockups)
 
 ## :memo: Meetings Notes
 * [Customer Meetings](https://github.com/bounswe/bounswe2019group10/wiki/Customer-Meetings)
