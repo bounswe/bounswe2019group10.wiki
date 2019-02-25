@@ -19,7 +19,7 @@
 * [Sümeyra Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/sumeyrayilmaz)
 * [Kaan Dura](https://github.com/bounswe/bounswe2019group10/wiki/kaandura)
 
-## Old Members
+## Former Members
 
 * [İsmet Sarı](https://github.com/bounswe/bounswe2019group10/wiki/ismetsari)
 
