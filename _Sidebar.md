@@ -1,13 +1,13 @@
-## Project
+## :computer: Project
 * [Requirements](https://github.com/bounswe/bounswe2019group10/wiki/Requirements)
 * [Questions](https://github.com/bounswe/bounswe2019group10/wiki/Questions)
 
-## Meetings Notes
+## :memo: Meetings Notes
 * [Customer Meetings](https://github.com/bounswe/bounswe2019group10/wiki/Customer-Meetings)
 * [Meeting 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-1---14.02.2019)
 * [Meeting 2 - 18.02.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-2---18.02.2019)
 
-## Group Members
+## :house_with_garden: Group Members
 
 * [Yavuz Demir](https://github.com/bounswe/bounswe2019group10/wiki/yavuzdemir)
 * [Murat Buldu](https://github.com/bounswe/bounswe2019group10/wiki/muratbuldu)
@@ -19,13 +19,13 @@
 * [Sümeyra Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/sumeyrayilmaz)
 * [Kaan Dura](https://github.com/bounswe/bounswe2019group10/wiki/kaandura)
 
-## Former Members
+## :broken_heart: Former Members
 
 * [İsmet Sarı](https://github.com/bounswe/bounswe2019group10/wiki/ismetsari)
 
-## Project Plan
+## :clipboard: Project Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group10/wiki/Communication-Plan)
 
-## Documents
+## :open_file_folder: Documents
 * [GitHub and Repository Researches](https://github.com/bounswe/bounswe2019group10/wiki/GitHub-&-Repository-Researches)
 
