@@ -7,7 +7,7 @@
 * **1.1.1 Guest Users**
   * **1.1.1.1.**  Guest users shall be able to sign up anytime in the site.
   * **1.1.1.2.**  Guest users shall be able to see a tutorial on each language.
-  * **1.1.1.3.**  Guest users shall be able to view experts' home pages.
+  * **1.1.1.3.**  Guest users shall be able to view experts' profile pages.
   * **1.1.1.4.**  Guest users shall be able to see options to sync with Linkedin, Facebook, etc.
   * **1.1.1.5.**  Guest users shall be able to use search mechanism.
   * **1.1.1.6.**  Guest users shall not be able to start to learn a language.
@@ -20,22 +20,20 @@
   * **1.1.2.3.**  Admin users shall be able to view any student user's progress.
  
 * **1.1.3 Registered Users**
-  * **1.1.3.1. Expert Users**
-    * **1.1.3.1.1.** Expert users shall be able to view student users' learning progress.
-    * **1.1.3.1.2.** Expert users shall be able to seen on the search. 
-    * **1.1.3.1.3.** Expert users shall be able to learn new languages like student users. 
-    * **1.1.3.1.4.** Expert users shall post comments to writing materials that they receive from student users.
-    * **1.1.3.1.5.** Expert users shall be able to annotate writing exercises.
-
-  * **1.1.3.2. Student Users** 
-     * **1.1.3.2.1.** Student users shall be able to select a language to learn.
-     * **1.1.3.2.2.** Student users shall be able to learn multiple languages simultaneously.
-     * **1.1.3.2.3.** Student users shall be able to choose the expert for the writing exercises.
-     * **1.1.3.2.4.** Student users shall be able to use both his/her level and lower level materials.
-     * **1.1.3.2.5.** Student users shall be able to see his/her learning process.
-     * **1.1.3.2.6.** Student users shall be able to search the content.
-     * **1.1.3.2.7.** Student users shall be able to annotate writing exercises.
-     * **1.1.3.2.8.** Student users shall be able to post comments for expert users.
+  * **1.1.3.1.** Users shall be able to view the progress of the other users that are interacted with through a writing assignment or communication mechanism(message).
+  * **1.1.3.2.** Users shall be able to be found on the search bar. 
+  * **1.1.3.3.** Users shall be able to learn as much new languages as they want. 
+  * **1.1.3.4.** Users shall post comments to writing materials that they receive from student users.
+  * **1.1.3.5.** Users shall be able to annotate writing exercises.
+  * **1.1.3.6.** Users shall be able to select a language to learn.
+  * **1.1.3.7.** Users shall be able to learn multiple languages simultaneously.
+  * **1.1.3.8.** Users shall be able to select another user for assigning the writing exercise to be evaluated.
+  * **1.1.3.9** Users shall be able to use materials which are presented for their current level and materials from previous levels.
+  * **1.1.3.10** Users shall be able to see their completed tasks, number of wrong-correct answers, completed percent of the course.
+  * **1.1.3.11** Users shall be able to search the content they are looking. This can be an expert or a language specific writing on a topic.
+  * **1.1.3.12** Users shall be able to annotate images and texts.
+  * **1.1.3.13** Student users shall be able to post comments to other users.
+  * **1.1.3.14** Student users shall be able to rate other users according to a user's expertise, communication skills and timing.
 
 </details>
 <br>
@@ -151,9 +149,8 @@
 <summary><strong>2.5. Account</strong></summary>
 <br>
 
-* **2.5.1.** System shall have contact information of user.
-* **2.5.2.** System shall hide the user information to guest users.
-* **2.5.3.** System shall hide the user information to signed users if the information sharing is not allowed by the user.
+* **2.5.1.** System shall hide the user information to guest users.
+* **2.5.2.** System shall hide the user information to signed users if the information sharing is not allowed by the user.
 
 
 </details>
