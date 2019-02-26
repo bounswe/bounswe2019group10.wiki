@@ -21,7 +21,7 @@
  
 * **1.1.3 Registered Users**
   * **1.1.3.1.** Users shall be able to view the progress of the other users that are interacted with through a writing assignment or communication mechanism(message).
-  * **1.1.3.2.** Users shall be able to be found on the search bar. 
+  * **1.1.3.2.** Users shall be found on the search bar. 
   * **1.1.3.3.** Users shall be able to learn as much new languages as they want. 
   * **1.1.3.4.** Users shall post comments to writing materials that they receive from student users.
   * **1.1.3.5.** Users shall be able to annotate writing exercises.
@@ -88,15 +88,13 @@
 <details>
 <summary><strong>1.5. Recommendation and Contribution</strong></summary>
 
-* **1.5.1. Expert Users**
-  * **1.5.1.1** The expert users shall be able to add new learning materials to the website.
-  * **1.5.1.2** The expert users shall be able to approve student users' requests to add new learning materials.
-  * **1.5.1.3** The expert users shall be able to decline student users' requests to add new learning materials.
+* **1.5.1.** The experts shall be able to add new learning materials to the website.
+* **1.5.2.** The experts shall be able to approve student users' requests to add new learning materials.
+* **1.5.3.** The experts shall be able to decline student users' requests to add new learning materials.
+* **1.5.4.** The students shall be able to recommend new learning materials to the website.
+* **1.5.5.** The students shall be take consent from a expert user of related language to add new learning materials.
+* **1.5.6.** The students shall be sent request to multiple expert users for any recommendation.
 
-* **1.5.2. Student Users**
-  * **1.5.2.1** The student users shall be able to recommend new learning materials to the website.
-  * **1.5.2.2** The student users shall take consent from a expert user of related language to add new learning materials.
-  * **1.5.2.3** The student users shall be able to sent request to multiple expert users for any recommendation.
 
 </details>
 <br>
@@ -110,8 +108,8 @@
 <summary><strong>2.1. Search</strong></summary>
 <br>
 
-* **2.1.1.** System shall be able to be searched through keywords and show the related content.
-* **2.1.2.** System shall be able to be searched by topic, type, difficulty and scope, and show the related content.
+* **2.1.1.** System shall provide a search algorithm through keywords and show the related content.
+* **2.1.2.** System shall provide a search algorithm by topic, type, difficulty and scope, and show the related content.
 
 </details>
 <br>
