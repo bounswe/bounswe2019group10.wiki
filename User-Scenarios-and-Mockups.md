@@ -23,7 +23,7 @@ Submit successful message is shown and the application returns to the exercises 
 ## Expert Scenario 
 Expert enters to the mobile app. Enters their credentials to login.
 
-Home screen is opened. To-do list and recent notifications are shown.
+Expert profile is opened. To-do list, recent notifications and recent reviews are shown.
 
 Expert has some tasks to do, such as reviewing writings and new learning materials. Expert choses to review new learning materials.
 
