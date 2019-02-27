@@ -42,12 +42,11 @@
 <summary><strong>1.2. Authentication</strong></summary>
 
 * **1.2.1. Sign Up**
-  * **1.2.1.1** The users shall be able to sign up anytime.
-  * **1.2.1.2** The users shall sign up by providing a unique username, an appropriate password and a valid email.
-  * **1.2.1.3** The users shall be able to sign up via Facebook.
+  * **1.2.1.1** The users shall be able to sign up by providing a unique username, an appropriate password and a valid email any time.
+  * **1.2.1.2** The users shall be able to sign up via Facebook.
 
 * **1.2.2. Sign In**
-  * **1.2.2.1** The users shall be able to sign in anytime by using username-password pair or email-password pair they provided when registering.
+  * **1.2.2.1** The users shall be able to sign in anytime by using username-password pair or email-password pair.
   * **1.2.1.2** The users shall be able to sign in via Facebook if they signed up via Facebook.
 
 </details>
@@ -58,13 +57,13 @@
 
 * **1.3.1. Personal Information**
   * **1.3.1.1** The users shall have a profile page.
-  * **1.3.1.2** The users shall complete the profile by providing necessary informations such as name, surname and contact information.
+  * **1.3.1.2** The users shall complete the profile by providing necessary informations such as name, surname and contact information. If a user possesses any experience with a language such as native, expert, beginner, etc, this information will also be appeared on the profile page.
   * **1.3.1.3** The users shall be able to load a profile picture.
 
 * **1.3.2. Language Dashboard**
   * **1.3.2.1** The users shall be able to add new languages to learn.
   * **1.3.2.2** The users shall be able to check his/her progress on each language he/she started to learn.
-  * **1.3.2.3** The users shall be able to stop learning a language.
+  * **1.3.2.3** The users shall be able to drop any language course they started.
 
 * **1.3.3. Settings**
   * **1.3.3.1** The users shall be able to change notifications preferences.
