@@ -132,7 +132,7 @@
 <summary><strong>2.4. Account</strong></summary>
 <br>
 
-* **2.4.1.** System shall hide the user information to signed users if the information sharing is not allowed by the user.
+* **2.4.1.** System shall have a hide option to allow users to disable sharing functionality of their profile pages.
 
 
 </details>
@@ -142,8 +142,7 @@
 <summary><strong>2.5. Learning Material</strong></summary>
 <br>
 
-* **2.6.1.** System shall have learning materials for every language and level.
-* **2.6.2.** System shall have a mechanism to let learners to upload new learning materials to system with permission of an expert.
+* **2.5.1.** System shall have learning materials for English, French, German and Spanish languages and if any new language is added, new materials will come along with the addition.
 
 </details>
 <br>
