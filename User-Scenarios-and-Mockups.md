@@ -1,5 +1,5 @@
 ## Student Scenario 
-Student enters to the mobile app. Enters their credientials to login.
+Student enters to the mobile app. Enters their credentials to login.
 
 Home screen is opened. Last actions and recent notifications are shown.
 
@@ -19,3 +19,16 @@ After student finishes the exercise, student submits the writing. (Submit button
 Expert list is shown and user selects an expert.
 
 Submit successful message is shown and the application returns to the exercises page.
+
+## Expert Scenario 
+Expert enters to the mobile app. Enters their credentials to login.
+
+Home screen is opened. To-do list and recent notifications are shown.
+
+Expert has some tasks to do, such as reviewing writings and new learning materials. Expert choses to review new learning materials.
+
+A listening material shows up which is uploaded by a learner.
+
+Expert listens and a confirmation popup shows up.
+
+Expert confirms the new learning material. 
