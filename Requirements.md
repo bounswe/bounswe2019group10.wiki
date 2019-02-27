@@ -7,7 +7,7 @@
 * **1.1.1 Guest Users**
   * **1.1.1.1.**  Guest users shall be able to sign up anytime in the site.
   * **1.1.1.2.**  Guest users shall be able to see a tutorial on each language.
-  * **1.1.1.3.**  Guest users shall be able to view experts' profile pages.
+  * **1.1.1.3.**  Guest users shall be able to view user profile pages with limited information such as their learning progress, when users started their courses, etc.
   * **1.1.1.4.**  Guest users shall be able to see options to sync with Linkedin, Facebook, etc.
   * **1.1.1.5.**  Guest users shall be able to use search mechanism.
   * **1.1.1.6.**  Guest users shall not be able to start to learn a language.
@@ -114,7 +114,7 @@
 <summary><strong>2.2. Recommendation</strong></summary>
 <br>
 
-* **2.2.1.** System shall recommend experts based on the level of the learner and scope of the specific writing content. 
+* **2.2.1.** System shall recommend experts, writing contents, learning materials, etc. 
 
 </details>
 <br>
@@ -124,34 +124,22 @@
 <br>
 
 * **2.3.1.** System shall support the W3C Web Annotation Data Model. 
-* **2.3.2.** System shall provide image and text formatted annotation by users.
 
 </details>
 <br>
 
 <details>
-<summary><strong>2.4. Rating and Comment</strong></summary>
+<summary><strong>2.4. Account</strong></summary>
 <br>
 
-* **2.4.1.** System shall provide a rating and comment system for users.
-* **2.4.2.** Ranking system shall include basic subjects such as timing. 
-
-</details>
-<br>
-
-<details>
-<summary><strong>2.5. Account</strong></summary>
-<br>
-
-* **2.5.1.** System shall hide the user information to guest users.
-* **2.5.2.** System shall hide the user information to signed users if the information sharing is not allowed by the user.
+* **2.4.1.** System shall hide the user information to signed users if the information sharing is not allowed by the user.
 
 
 </details>
 <br>
 
 <details>
-<summary><strong>2.6. Learning Material</strong></summary>
+<summary><strong>2.5. Learning Material</strong></summary>
 <br>
 
 * **2.6.1.** System shall have learning materials for every language and level.
