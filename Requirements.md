@@ -77,7 +77,7 @@
 <summary><strong>1.4. Communication</strong></summary>
 <br>
 
-* **1.4.1.** The users shall be able to send messages each other.
+* **1.4.1.** The users shall be able to send messages to each other if the receiver user accepts the sender's message.
 * **1.4.2.** The users shall get notifications when they get a message from other users if they have chosen to get notifications.
 * **1.4.3.** The users shall be able to block other users if they don't want to receive messages from them.
 
