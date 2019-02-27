@@ -87,13 +87,10 @@
 <details>
 <summary><strong>1.5. Recommendation and Contribution</strong></summary>
 
-* **1.5.1.** The experts shall be able to add new learning materials to the website.
-* **1.5.2.** The experts shall be able to approve student users' requests to add new learning materials.
-* **1.5.3.** The experts shall be able to decline student users' requests to add new learning materials.
-* **1.5.4.** The students shall be able to recommend new learning materials to the website.
-* **1.5.5.** The students shall be take consent from a expert user of related language to add new learning materials.
-* **1.5.6.** The students shall be sent request to multiple expert users for any recommendation.
-
+* **1.5.1.** The users shall be able to add new learning materials to the website.
+* **1.5.2.** The users which are advance or above advance on the target language shall be able to approve other users' requests to add new learning materials to target language. If they do not see fit the contents they shall be able to reject contents which are presented.
+* **1.5.3.** The users shall be able to recommend new learning materials to the website.
+* **1.5.4.** Multiple users which are advance or above advance on the language that the material presented shall be able to vote for the material.
 
 </details>
 <br>
