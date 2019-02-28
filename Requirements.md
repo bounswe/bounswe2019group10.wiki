@@ -56,6 +56,7 @@
   * **1.1.3.12** Users shall be able to annotate images and texts.
   * **1.1.3.13** Student users shall be able to post comments to other users.
   * **1.1.3.14** Student users shall be able to rate other users according to a user's expertise, communication skills and timing.
+  * **1.1.3.15** Users shall be able to a learner and an expert simultaneously.
 
 </details>
 <br>
