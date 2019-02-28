@@ -5,4 +5,4 @@
 | All team members | Slack | Keeping group members up to date | Anytime |
 | All team members | Piazza | Reviewing and discussing customer demands | Anytime |
 | All team members | Google Drive | Having an easily accessible and editable environment | Anytime |
-| All team members | CmpE Student Lounge | Making scheduled plans for the upcoming week | On Monday at 7pm |
+| All team members | CmpE Student Lounge | Making scheduled plans for the upcoming week | On Mondays at 7pm |
