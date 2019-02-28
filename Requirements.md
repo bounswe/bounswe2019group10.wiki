@@ -1,3 +1,25 @@
+## Glossary
+
+* **_Account:_**
+
+* **_Admin User:_**
+* **_Annotation:_**
+* **_Availability:_**
+* **_Communication:_**
+* **_Guest User:_**
+* **_Language Dashboard:_**
+* **_Learning Material:_**
+* **_Profile:_**
+* **_Recommendation:_**
+* **_Reliability:_**
+* **_Scalability:_**
+* **_Search:_**
+* **_Security:_**
+* **_Settings:_**
+* **_Sign In:_**
+* **_Sign Up:_**
+* **_User:_**
+
 ## Functional Requirements
 * ### 1. User Requirements
 <ul>
