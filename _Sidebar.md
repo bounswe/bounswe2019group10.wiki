@@ -20,11 +20,11 @@
 * [Nevzat Ersoy](https://github.com/bounswe/bounswe2019group10/wiki/nevzatersoy)
 * [Sümeyra Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/sumeyrayilmaz)
 * [Kaan Dura](https://github.com/bounswe/bounswe2019group10/wiki/kaandura)
-* [Erdinç Oğuz](https://github.com/bounswe/bounswe2019group10/wiki/Erdin%C3%A7-O%C4%9Fuz)
 
 ## :broken_heart: Former Members
 
 * [İsmet Sarı](https://github.com/bounswe/bounswe2019group10/wiki/ismetsari)
+* [Erdinç Oğuz](https://github.com/bounswe/bounswe2019group10/wiki/Erdin%C3%A7-O%C4%9Fuz)
 
 ## :clipboard: Project Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group10/wiki/Communication-Plan)
