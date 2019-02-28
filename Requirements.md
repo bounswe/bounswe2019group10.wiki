@@ -15,10 +15,10 @@
 * **_Scalability:_**
 * **_Search:_**
 * **_Security:_**
-* **_Settings:_**
-* **_Sign In:_**
-* **_Sign Up:_**
-* **_User:_**
+* **_Settings:_** _A set of choices specific to each user_
+* **_Sign In:_** _Entering to the application by providing correct email and password_
+* **_Sign Up:_** _Creating an account to be a member of application_
+* **_User:_** _A person that interacts with the application_
 
 ## Functional Requirements
 * ### 1. User Requirements
