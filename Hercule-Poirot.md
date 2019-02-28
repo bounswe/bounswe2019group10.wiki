@@ -17,8 +17,8 @@ Expert profile is opened. To-do list, recent notifications and recent reviews ar
 
 Expert has some tasks to do, such as reviewing writings and new learning materials. Expert choses to review new learning materials.
 
-A listening material shows up which is uploaded by a learner.
+A reading material shows up which is uploaded by a learner.
 
-Expert listens and a confirmation popup shows up.
+Expert reads and a vote popup shows up.
 
-Expert confirms the new learning material.
+Expert votes yes for the new learning material.
