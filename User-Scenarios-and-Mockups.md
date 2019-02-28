@@ -1,24 +1,6 @@
-## Student Scenario 
-Student enters to the mobile app. Enters their credentials to login.
+### [1. Bilgehan Işık](https://github.com/bounswe/bounswe2019group10/wiki/Bilgehan-I%C5%9F%C4%B1k)
+Bilgehan is an university student and wants to pass the English exam to start his education. The exam contains reading, listening and writing parts. His reading and listening are both really good because he enjoys listening music and follows daily newspapers from the various resources but he has not so much experience with writing. So he wants to make more writing exercises.
 
-Home screen is opened. Last actions and recent notifications are shown.
-
-
-Student users shall be able to select a specific language to learn from the navigation bar. (English is selected.)
-
-Language Home page is shown. (A button list Reading exercise, writing exercise, progress)
-
-Student pressed "writing exercise" button and "writing exercises page" is shown.(2 tabs "new exercise", "finished exercises". Default is "new exercise".)
-
-Student selects a topic ("The Industrial Revolution And Child Labor")
-
-Writing exercise page is shown and timer is started for 30 mins.
-
-After student finishes the exercise, student submits the writing. (Submit button pressed.)
-
-Expert list is shown and user selects an expert.
-
-Submit successful message is shown and the application returns to the exercises page.
 
 ## Expert Scenario 
 Expert enters to the mobile app. Enters their credentials to login.
