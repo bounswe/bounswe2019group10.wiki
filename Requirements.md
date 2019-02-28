@@ -147,6 +147,15 @@
 </details>
 <br>
 
+<details>
+<summary><strong>2.6. Notifications</strong></summary>
+<br>
+
+* **2.6.1.** System shall send notifications to the user when an action that touches the user occurs.
+
+</details>
+<br>
+
 
 </ul>
 
