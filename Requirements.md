@@ -128,7 +128,7 @@
 <br>
 
 * **2.1.1.** System shall provide a search algorithm through keywords and show the related content.
-* **2.1.2.** System shall provide a search algorithm by topic, type, difficulty and scope, and show the related content.
+* **2.1.2.** System shall provide semantic search by an algorithm that selects materials by topic, type, difficulty and scope, and show the related content.
 
 </details>
 <br>
