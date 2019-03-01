@@ -174,7 +174,7 @@
 <summary><strong>2.6. Notifications</strong></summary>
 <br>
 
-* **2.6.1.** System shall send notifications to the user when an action that touches the user occurs.
+* **2.6.1.** System shall send notifications to the user when the user gets a message, a feedback from an expert or a comment about herself/himself.
 
 </details>
 <br>
