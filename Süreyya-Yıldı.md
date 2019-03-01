@@ -25,16 +25,38 @@ Süreyya opened the website of the platform.
 
 Home screen was opened. Tutorials, sign-up and sign-in parts were shown.
 
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/1.PNG?raw=true)
+
 She clicked "Take a Tutorial" button.
 
 "Tutorials" page was shown. This page included a list of languages and she selected Spanish.
 
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/2.PNG?raw=true)
+
 She took the tutorial that includes some exercises.
+
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/3.PNG?raw=true)
+
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/4.PNG?raw=true)
+
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/5.PNG?raw=true)
+
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/6.PNG?raw=true)
 
 She liked it and decided to sign-up and clicked the sign-up button.
 
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/7.PNG?raw=true)
+
 She signed up with her username, e-mail and password.
 
-She enrolled to the Spanish course.
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/8.PNG?raw=true)
+
+She enrolled to the redirection page.
+
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/9.PNG?raw=true)
 
 She also took a placement test to be an expert in English.
+
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/10.PNG?raw=true)
+
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/11.PNG?raw=true)
