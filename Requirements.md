@@ -1,20 +1,20 @@
 ## Glossary
 
-* **_Account:_**
+* **_Account:_** _A set of information related to application and different for each user_
 
-* **_Admin User:_**
-* **_Annotation:_**
-* **_Availability:_**
-* **_Communication:_**
-* **_Guest User:_**
-* **_Language Dashboard:_**
-* **_Learning Material:_**
-* **_Profile:_**
-* **_Recommendation:_**
-* **_Reliability:_**
-* **_Scalability:_**
-* **_Search:_**
-* **_Security:_**
+* **_Admin User:_** _A person who is responsible for system sustainability and management in general_
+* **_Annotation:_** _A feature that allows users to attach some explanatory content to items_
+* **_Availability:_** _Application must be accessible from different platforms_ 
+* **_Communication:_** _Interaction between users inside application by sending message_
+* **_Guest User:_** _A person who does not have an account and have restricted access to the application_
+* **_Language Dashboard:_** _A part of profile page which contains names of languages being learned by the user and progress bar_
+* **_Learning Material:_** _A set of exercises related to a language_
+* **_Profile:_** _A page specific for each user and has user related information_
+* **_Recommendation:_** _A suggestion system for users to add new learning materials_
+* **_Reliability:_** _System must have secure the database and be prepared for any type of incident_
+* **_Scalability:_** 
+* **_Search:_** 
+* **_Security:_** _Protecting user information and assuring unique username policy_
 * **_Settings:_** _A set of choices specific to each user_
 * **_Sign In:_** _Entering to the application by providing correct email and password_
 * **_Sign Up:_** _Creating an account to be a member of application_
