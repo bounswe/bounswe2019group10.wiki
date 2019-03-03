@@ -12,8 +12,8 @@
 * **_Profile:_** _A page specific for each user and has user related information_
 * **_Recommendation:_** _A suggestion system for users to add new learning materials_
 * **_Reliability:_** _System must have secure the database and be prepared for any type of incident_
-* **_Scalability:_** 
-* **_Search:_** 
+* **_Scalability:_** _The ability of the application to handle a growing number of users_
+* **_Search:_** _A tool to help the users find the relevant contents in the application_
 * **_Security:_** _Protecting user information and assuring unique username policy_
 * **_Settings:_** _A set of choices specific to each user_
 * **_Sign In:_** _Entering to the application by providing correct email and password_
