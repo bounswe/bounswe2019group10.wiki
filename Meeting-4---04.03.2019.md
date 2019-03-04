@@ -4,13 +4,10 @@
 1. Review of last week
 1. Discussion about assignment of this week
 1. Learning what case and class diagrams are
-1. Forming three different scenarios
-1. Splitting into three different groups
+1. Discussion about how to divide  the assignment into two weeks
 1. Task sharing
 
 ## Meeting Details
-
-
 
 | | |
 |-|-|
@@ -31,10 +28,10 @@
 
 
 ## Meeting Notes
-1. We met with our new teammate and learned about him.
-1. Each group member introduced himself/herself to our new teammate.
-1. We examined the new assignment and discussed about the difference between mockup and scenario.
-1. We discussed which user types should be used in our scenarios.
+1. Discussed how to share sequence diagrams.
+1. Discussed what kind of functions users have.
+1. We examined the new assignment's examples from previous group's diagrams.
+1. We talked about if there is a relation between class diagram and sequence diagram.
 1. We formed three different groups and shared tasks.
 1. We agreed on that each group will write one scenario and design one mockup accordingly.
 1. We assigned expert user type to group1, student user type to group2, guest user type to group3.
