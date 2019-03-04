@@ -3,7 +3,7 @@
 ## Agenda
 1. Review of last week
 1. Discussion about assignment of this week
-1. Learning what mockup and scenario are
+1. Learning what case and class diagrams are
 1. Forming three different scenarios
 1. Splitting into three different groups
 1. Task sharing
@@ -14,19 +14,18 @@
 |-|-|
 | Meeting Time | 19.00 - 20.00 |
 | Location | CMPE Student Lounge |
-| Note Taker | Fahri Can Şanlı |
+| Note Taker | Ahmet Yavuz Demir |
 
 ### Attendees
 * [x] [Yavuz Demir](https://github.com/bounswe/bounswe2019group10/wiki/yavuzdemir)
 * [x] [Murat Buldu](https://github.com/bounswe/bounswe2019group10/wiki/muratbuldu)
 * [x] [Fahri Can Şanlı](https://github.com/bounswe/bounswe2019group10/wiki/fahricansanli)
 * [x] [Hasan Basri Balaban](https://github.com/bounswe/bounswe2019group10/wiki/hasanbasribalaban)
-* [ ] [Abdurrahman Emre Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/abdurrahmanemreyilmaz)
+* [x] [Abdurrahman Emre Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/abdurrahmanemreyilmaz)
 * [x] [Melih Demir](https://github.com/bounswe/bounswe2019group10/wiki/melihdemir)
 * [x] [Nevzat Ersoy](https://github.com/bounswe/bounswe2019group10/wiki/nevzatersoy)
 * [x] [Sümeyra Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/sumeyrayilmaz)
 * [x] [Kaan Dura](https://github.com/bounswe/bounswe2019group10/wiki/kaandura)
-* [x] [Erdinç Oğuz](https://github.com/bounswe/bounswe2019group10/wiki/erdinçoğuz)
 
 
 ## Meeting Notes
