@@ -10,6 +10,8 @@
 
 ## Meeting Details
 
+
+
 | | |
 |-|-|
 | Meeting Time | 19.00 - 20.00 |
