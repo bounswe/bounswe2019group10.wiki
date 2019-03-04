@@ -24,7 +24,7 @@
 ## :broken_heart: Former Members
 
 * [İsmet Sarı](https://github.com/bounswe/bounswe2019group10/wiki/ismetsari)
-* [Erdinç Oğuz](https://github.com/bounswe/bounswe2019group10/wiki/Erdin%C3%A7-O%C4%9Fuz)
+* Erdinç Oğuz
 
 ## :clipboard: Project Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group10/wiki/Communication-Plan)
