@@ -32,21 +32,21 @@
 1. Discussed what kind of functions users have.
 1. We examined the new assignment's examples from previous group's diagrams.
 1. We talked about if there is a relation between class diagram and sequence diagram.
-1. We formed three different groups and shared tasks.
-1. We agreed on that each group will write one scenario and design one mockup accordingly.
-1. We assigned expert user type to group1, student user type to group2, guest user type to group3.
+1. We talked about which platform we should use while drawing diagrams.
+1. We decided on waiting the P.S. for clarifications.
+1. Sites and links discussed in the meeting saved to Drive.
 
 ## Action Items
 
 | Person      | Action Item | Deadline   |
 |-------------|-------------|------------|
-| Everyone | Reading the new assignment in detail | 23.00, 27.02.2019 |
-| Melih Demir | Design of mockup of group1 | 23.00, 03.03.2019 |
-| Yavuz Demir | Writing scenario of group1 | 23.00, 28.02.2019 |
-| Kaan Dura | Writing scenario of group1 | 23.00, 28.02.2019 |
-| Nevzat Ersoy | Design of mockup of group2 | 23.00, 03.03.2019 |
-| Murat Buldu | Writing scenario of group2 | 23.00, 28.02.2019 |
-| Erdinç Oğuz | Writing scenario of group2 | 23.00, 28.02.2019 |
-| Hasan Basri Balaban | Design of mockup of group3 | 23.00, 03.03.2019 |
-| Sümeyra Yılmaz | Writing scenario of group3 | 23.00, 28.02.2019 |
-| Fahri Can Şanlı | Writing scenario of group3 | 23.00, 28.02.2019 |
+| Abdurrahman Emre Yilmaz | Merging diagrams | 23.00, 10.03.2019 |
+| Melih Demir | creating use case diagrams | 23.00, 09.03.2019 |
+| Yavuz Demir | creating class diagram | 23.00, 09.03.2019 |
+| Kaan Dura | creating class diagram | 23.00, 09.03.2019 |
+| Nevzat Ersoy | creating use case diagrams | 23.00, 09.03.2019 |
+| Murat Buldu | creating class diagram | 23.00, 09.03.2019 |
+| Abdurrahman Emre Yilmaz | creating class diagram | 23.00, 09.03.2019 |
+| Hasan Basri Balaban | creating use case diagrams | 23.00, 09.03.2019 |
+| Sümeyra Yılmaz | creating use case diagrams | 23.00, 09.03.2019 |
+| Fahri Can Şanlı | creating class diagram | 23.00, 09.03.2019 |
