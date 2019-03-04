@@ -11,13 +11,13 @@
 
 ## Scenario with Mockups
 
-Expert enters to the mobile app. Enters their credentials to login.
+Hercule enters to the mobile app. He enters his credentials to login.
 
 ![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/c1.PNG?raw=true)
 
 Expert profile is opened. To-do list, recent notifications and recent reviews are shown.
 
-Expert has some tasks to do, such as reviewing writings and new learning materials. Expert choses to review new learning materials.
+He has some tasks to do, such as reviewing writings and new learning materials. Hercule chooses to review new learning materials.
 
 ![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/c2.PNG?raw=true)
 
@@ -25,8 +25,8 @@ A reading material shows up which is uploaded by a learner.
 
 ![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/c3.PNG?raw=true)
 
-Expert reads and a vote popup shows up.
+He reads the document and a vote pop-up appears.
 
 ![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/c4.PNG?raw=true)
 
-Expert votes yes for the new learning material.
+Hercule votes yes for the new learning material.
