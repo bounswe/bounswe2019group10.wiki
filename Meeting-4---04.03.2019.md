@@ -40,13 +40,13 @@
 
 | Person      | Action Item | Deadline   |
 |-------------|-------------|------------|
-| Abdurrahman Emre Yilmaz | Merging diagrams | 23.00, 10.03.2019 |
-| Melih Demir | creating use case diagrams | 23.00, 09.03.2019 |
-| Yavuz Demir | creating class diagram | 23.00, 09.03.2019 |
-| Kaan Dura | creating class diagram | 23.00, 09.03.2019 |
-| Nevzat Ersoy | creating use case diagrams | 23.00, 09.03.2019 |
-| Murat Buldu | creating class diagram | 23.00, 09.03.2019 |
-| Abdurrahman Emre Yilmaz | creating class diagram | 23.00, 09.03.2019 |
-| Hasan Basri Balaban | creating use case diagrams | 23.00, 09.03.2019 |
-| Sümeyra Yılmaz | creating use case diagrams | 23.00, 09.03.2019 |
-| Fahri Can Şanlı | creating class diagram | 23.00, 09.03.2019 |
+| Abdurrahman Emre Yilmaz | Merging diagrams | 23.00, 12.03.2019 |
+| Melih Demir | creating use case diagrams | 23.00, 11.03.2019 |
+| Yavuz Demir | creating class diagram | 23.00, 11.03.2019 |
+| Kaan Dura | creating class diagram | 23.00, 11.03.2019 |
+| Nevzat Ersoy | creating use case diagrams | 23.00, 11.03.2019 |
+| Murat Buldu | creating class diagram | 23.00, 11.03.2019 |
+| Abdurrahman Emre Yilmaz | creating class diagram | 23.00, 11.03.2019 |
+| Hasan Basri Balaban | creating use case diagrams | 23.00, 11.03.2019 |
+| Sümeyra Yılmaz | creating use case diagrams | 23.00, 11.03.2019 |
+| Fahri Can Şanlı | creating class diagram | 23.00, 11.03.2019 |
