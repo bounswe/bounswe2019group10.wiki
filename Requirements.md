@@ -110,9 +110,9 @@
 <details>
 <summary><strong>1.5. Recommendation and Contribution</strong></summary>
 
-* **1.5.1.** The users shall be able to add new learning materials to the website.
+* **1.5.1.** The users shall be able to add new learning materials to the website/Mobile app.
 * **1.5.2.** The users who are on advance level or above advance level on the target language shall be able to approve other users' requests to add new learning materials to target language. If they do not see fit the contents they shall be able to reject contents which are presented.
-* **1.5.3.** The users shall be able to recommend new learning materials to the website.
+* **1.5.3.** The users shall be able to recommend new learning materials to the website/Mobile app.
 * **1.5.4.** Multiple users who are on advance level or above advance level on the language that the material presented shall be able to vote for the material.
 
 </details>
