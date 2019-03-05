@@ -24,7 +24,7 @@
 
 ## :broken_heart: Former Members
 
-* [İsmet Sarı](https://github.com/bounswe/bounswe2019group10/wiki/ismetsari)
+* İsmet Sarı
 * Erdinç Oğuz
 
 ## :clipboard: Project Plan
