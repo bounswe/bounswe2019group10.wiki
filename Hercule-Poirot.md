@@ -30,3 +30,4 @@ He reads the document and a vote pop-up appears.
 ![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/c4.PNG?raw=true)
 
 Hercule votes yes for the new learning material.
+If sufficient number of experts vote yes, the new material will be served to the learners. 
