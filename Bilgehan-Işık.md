@@ -6,8 +6,9 @@
 ## Acceptance Criteria
 - 1.1.3.6. Users shall be able to select a language to learn.
 - 1.1.3.9 Users shall be able to use materials which are presented for their current level and materials from previous levels.
-- 1.1.3.10 Users shall be able to see their completed tasks, number of wrong-correct answers, completed percent of the course.
-- 1.1.3.11 Users shall be able to search the content they are looking. This can be an expert or a language specific writing on a topic.
+- 1.1.3.16 User can select one of the materials he prefers to do.
+- 1.1.3.17 User can select the expert who will review his writing exercise.
+- 1.1.3.18 User can see the notifications after he logs in.
 
 ## Scenario with Mockups
 Bilgehan wanted to make some writing exercises at home. Then he entered to the mobile app and entered his credentials to login.
