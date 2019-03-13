@@ -57,7 +57,9 @@
   * **1.1.3.13** Student users shall be able to post comments to other users.
   * **1.1.3.14** Student users shall be able to rate other users according to a user's expertise, communication skills and timing.
   * **1.1.3.15** Users shall be able to a learner and an expert simultaneously.
-
+  * **1.1.3.16** User can select one of the materials he prefers to do.
+  * **1.1.3.17** User can select the expert who will review his writing exercise.
+  * **1.1.3.18** User can see the notifications after he logs in.
 </details>
 <br>
 
