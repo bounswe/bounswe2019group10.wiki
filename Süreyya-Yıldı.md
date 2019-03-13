@@ -43,20 +43,12 @@ She took the tutorial that includes some exercises.
 
 ![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/6.PNG?raw=true)
 
-She liked it and decided to sign-up and clicked the sign-up button.
-
-![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/7.PNG?raw=true)
-
-She signed up with her username, e-mail and password.
+She liked it and decided to sign-up and clicked the sign-up button. She signed up with her username, e-mail and password.
 
 ![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/8.PNG?raw=true)
 
-She enrolled to the redirection page.
+She enrolled to the redirection page. And then she select homepage for redirection.
 
-![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/9.PNG?raw=true)
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/updated.JPG?raw=true)
 
-She also took a placement test to be an expert in English.
-
-![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/10.PNG?raw=true)
-
-![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/11.PNG?raw=true)
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/1.PNG?raw=true)
