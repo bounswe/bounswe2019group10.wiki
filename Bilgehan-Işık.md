@@ -17,7 +17,7 @@ Bilgehan wanted to make some writing exercises at home. Then he entered to the m
 
 Home screen was opened. Last actions and recent notifications were shown.
 
-![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/1.2.PNG?raw=true)
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/B12.PNG?raw=true)
 
 He selected "English" in the navigation bar.
 
