@@ -12,3 +12,8 @@
 ![searchUser_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/searchUser.png?raw=true)
 
 ---Nevzat Ersoy---
+
+## Sequence Diagram For Updating User Information
+![updateUser_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/updateUser.png?raw=true)
+
+---Fahri Can Şanlı---
