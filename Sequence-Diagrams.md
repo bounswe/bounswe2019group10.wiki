@@ -17,3 +17,8 @@
 ![updateUser_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/updateUser.png?raw=true)
 
 ---Fahri Can Şanlı---
+
+## Sequence Diagram For Uploading material
+![materialUpload_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/Material_Upload.jpg?raw=true)
+
+---Ahmet Yavuz Demir---
