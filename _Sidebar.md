@@ -13,7 +13,7 @@
 * [Meeting 3 - 25.02.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-3---25.02.2019)
 * [Meeting 4 - 04.03.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-4---04.03.2019)
 * [Meeting 5 - 11.03.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-5---11.03.2019)
-* [Meeting 6 - 11.03.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-6---18.03.2019)
+* [Meeting 6 - 18.03.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-6---18.03.2019)
 
 ## :house_with_garden: Group Members
 
