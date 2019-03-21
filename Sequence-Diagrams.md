@@ -17,7 +17,7 @@
 ![updateUser_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/updateUser.png?raw=true)
 
 ## Sequence Diagram For Starting Learning A New Language
-![updateUser_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/addLanguage.png?raw=true)
+![addLanguage_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/addLang.png?raw=true)
 
 ---Fahri Can Şanlı---
 
