@@ -24,6 +24,8 @@
 ## Annotation
 ![annotation_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/annotation.png?raw=true)
 
+---Murat Buldu---
+
 ## Sequence Diagram for Login Scenario
 ![materialDeletion_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/loginSeq.png?raw=true)
 
