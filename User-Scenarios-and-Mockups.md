@@ -1,7 +1,6 @@
 ### [1. Bilgehan Işık](https://github.com/bounswe/bounswe2019group10/wiki/Bilgehan-I%C5%9F%C4%B1k)
 
-Bilgehan is an university student and wants to pass the English exam to start his education. The exam contains reading, listening and writing parts. His reading and listening are both really good because he enjoys listening music and follows daily newspapers from the various resources but he has not so much experience with writing. So he wants to make more writing exercises.
-
+Bilgehan is 29 years old and has been working for 5 years for the same company. Although his evaluation results were good at the previous years, he did not get any promotion. When he asked the reason to his superiors, they said he should get good results at English exams. So he decided to learn English and searched for the resources online and then, he found our app (YALP). Now, he uses our app regularly, especially he likes the writing process in our app because writing feedbacks help him a lot for his progress.
 
 ### [2. Hercule Poirot](https://github.com/bounswe/bounswe2019group10/wiki/Hercule-Poirot) 
 
