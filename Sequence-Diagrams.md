@@ -28,3 +28,6 @@
 ![materialDeletion_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/Deleting%20a%20material.jpg?raw=true)
 
 ---Ahmet Yavuz Demir---
+
+## Annotation
+![annotation_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/annotation.png?raw=true)
