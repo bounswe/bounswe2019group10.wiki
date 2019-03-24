@@ -1,0 +1,1 @@
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/use-cases-diagram.png?raw=true)
