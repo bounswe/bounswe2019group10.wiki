@@ -10,6 +10,7 @@
 - 1.5.4.  Multiple users who are on advance level or above advance level on the language that the material presented shall be able to vote for the material.
 
 ## Scenario with Mockups
+Hercule uses YALPP regularly, so he has already an account in our application. 
 
 Hercule enters to the mobile app. He enters his credentials to login.
 
