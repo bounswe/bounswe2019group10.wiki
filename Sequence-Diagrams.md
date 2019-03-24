@@ -22,7 +22,7 @@
 ---Fahri Can Şanlı---
 
 ## Sequence Diagram For Uploading material
-![materialUpload_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/Material_Upload.jpg?raw=true)
+![materialUpload_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/MaterialUpload.jpg?raw=true)
 
 ## Sequence Diagram For deleting a material
 ![materialDeletion_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/Deleting%20a%20material.jpg?raw=true)
