@@ -1,1 +1,1 @@
-![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Class%20Diagrams.svg)
+![](https://github.com/bounswe/bounswe2019group10/blob/master/images/ClassDiagrams.svg)
