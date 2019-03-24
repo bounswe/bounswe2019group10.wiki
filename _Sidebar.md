@@ -3,7 +3,7 @@
 * [Questions](https://github.com/bounswe/bounswe2019group10/wiki/Questions)
 * [User Scenarios and Mockups](https://github.com/bounswe/bounswe2019group10/wiki/User-Scenarios-and-Mockups)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group10/wiki/Sequence-Diagrams)
-* [Use Cases Diagram](https://github.com/bounswe/bounswe2019group10/wiki/Use-Case-Diagrams)
+* [Use Cases Diagram](https://github.com/bounswe/bounswe2019group10/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2019group10/wiki/Class-Diagram)
 
 ## :memo: Meetings Notes
