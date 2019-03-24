@@ -21,7 +21,7 @@
 - 2.5 User account password shall be valid.
 
 ## Scenario with Mockups
-Süreyya opened the website of the platform.
+While Süreyya was searching for available online resources, she saw our website in her favorite search engine for the first time and then, opened the website of the platform.
 
 Home screen was opened. Tutorials, sign-up and sign-in parts were shown.
 
