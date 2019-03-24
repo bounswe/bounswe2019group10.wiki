@@ -23,3 +23,8 @@
 
 ## Annotation
 ![annotation_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/annotation.png?raw=true)
+
+## Sequence Diagram for Login Scenario
+![materialDeletion_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/login.png?raw=true)
+
+---Kaan Dura---
