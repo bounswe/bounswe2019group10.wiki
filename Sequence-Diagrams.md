@@ -21,7 +21,7 @@
 
 ---Ahmet Yavuz Demir---
 
-## Annotation
+## Sequence Diagram for Annotation
 ![annotation_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/annotation.png?raw=true)
 
 ---Murat Buldu---
@@ -30,3 +30,10 @@
 ![materialDeletion_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/loginSeq.png?raw=true)
 
 ---Kaan Dura---
+
+## Sequence Diagram for Chat
+![chat_diagram](https://github.com/bounswe/bounswe2019group10/blob/master/images/SequenceDiagrams/ChatDiagram.png)
+
+---Sümeyra Yılmaz---
+
+
