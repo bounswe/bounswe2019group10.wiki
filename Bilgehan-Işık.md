@@ -1,7 +1,7 @@
 ## Story
-- I want to pass the English exam.
+- I want to get promoted.
 - I want to be more proficient in English.
-- I am also curious about other languages.
+- I want to get good grades to pass the English exams.
 
 ## Acceptance Criteria
 - 1.1.3.6. Users shall be able to select a language to learn.
