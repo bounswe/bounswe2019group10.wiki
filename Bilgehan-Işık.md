@@ -11,6 +11,7 @@
 - 1.1.3.18 User can see the notifications after he logs in.
 
 ## Scenario with Mockups
+Bilgehan uses YALPP regularly, so he has already an account in our application.
 Bilgehan wanted to make some writing exercises at home. Then he entered to the mobile app and entered his credentials to login.
 
 ![](https://github.com/bounswe/bounswe2019group10/blob/master/images/Mockups/B1.png?raw=true)
