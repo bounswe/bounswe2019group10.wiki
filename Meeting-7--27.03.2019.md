@@ -1,4 +1,4 @@
-# Meeting 7 27.03.2019
+# Meeting 7 
 
 ## Agenda
 1. Review of the last week
