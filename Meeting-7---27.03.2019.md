@@ -14,7 +14,7 @@
 | Note Taker | Sümeyra Yılmaz |
 
 ### Attendees
-* [ ] [Yavuz Demir](https://github.com/bounswe/bounswe2019group10/wiki/yavuzdemir)
+* [X] [Yavuz Demir](https://github.com/bounswe/bounswe2019group10/wiki/yavuzdemir)
 * [x] [Murat Buldu](https://github.com/bounswe/bounswe2019group10/wiki/muratbuldu)
 * [x] [Fahri Can Şanlı](https://github.com/bounswe/bounswe2019group10/wiki/fahricansanli)
 * [x] [Hasan Basri Balaban](https://github.com/bounswe/bounswe2019group10/wiki/hasanbasribalaban)
