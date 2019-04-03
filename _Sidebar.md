@@ -34,8 +34,11 @@
 * İsmet Sarı
 * Erdinç Oğuz
 
-## :clipboard: Project Plan
+## 📋 : Project Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group10/wiki/Communication-Plan)
+
+## 📋 : Deliverables
+* [Milestone Report](https://github.com/bounswe/bounswe2019group10/blob/master/deliverables/M1-Group10.pdf)
 
 ## :open_file_folder: Documents
 * [GitHub and Repository Researches](https://github.com/bounswe/bounswe2019group10/wiki/GitHub-&-Repository-Researches)
