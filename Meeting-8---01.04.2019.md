@@ -44,7 +44,7 @@
 |-------------|-------------|------------|
 | All members | Study the milestone report | 23.59, 02.04.2019 |
 | Murat Buldu | Merge of every documentation into projectLibre | 23.59, 07.04.2019 |
-| Yavuz Demir | Preparation of communication plan and first draft requirements plan documentations | 23.59, 05.04.2019 |
+| Yavuz Demir | Preparation of project plan, communication plan and first draft requirements plan documentations | 23.59, 05.04.2019 |
 | Melih Demir | Preparation of documentation | 23.59, 05.04.2019 |
 | Sümeyra Yılmaz | Preparation of evaluations documentations | 23.59, 05.04.2019 |
 | Kaan Dura | Web mockup documentations | 23.59, 05.04.2019 |
