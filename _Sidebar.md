@@ -5,6 +5,7 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2019group10/wiki/Sequence-Diagrams)
 * [Use Cases Diagram](https://github.com/bounswe/bounswe2019group10/wiki/Use-Cases-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2019group10/wiki/Class-Diagram)
+* [Project Plan](https://github.com/bounswe/bounswe2019group10/wiki/Project-Plan)
 
 ## :memo: Meetings Notes
 * [Customer Meetings](https://github.com/bounswe/bounswe2019group10/wiki/Customer-Meetings)
