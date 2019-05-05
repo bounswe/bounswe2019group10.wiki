@@ -43,6 +43,7 @@
 
 ## 📋 Deliverables
 * [Milestone Report](https://github.com/bounswe/bounswe2019group10/blob/master/deliverables/M1-Group10.pdf)
+* [Practice App Documentation](https://github.com/bounswe/bounswe2019group10/wiki/Practice-App-Documentation)
 
 ## :open_file_folder: Documents
 * [GitHub and Repository Researches](https://github.com/bounswe/bounswe2019group10/wiki/GitHub-&-Repository-Researches)
