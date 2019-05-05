@@ -1,3 +1,30 @@
 ## 1. Source Code and the Deployed System
-* ### 1.1 Source Code : [practice-app](https://github.com/bounswe/bounswe2019group10/tree/master/practice-app)
-* ### 1.2 Deployed System : 
+### 1.1 Source Code : [practice-app](https://github.com/bounswe/bounswe2019group10/tree/master/practice-app)
+### 1.2 Deployed System : 
+
+## 2. Documentation
+### 2.1 Brief Description of Software
+Our software works as a search engine. It only accepts one English word, and it can return the definition, antonym or synonym of the given word. 
+
+### 2.2 System Requirements
+**2.2.1 Search**
+
+**2.2.1.1 Definition** 
+
+The system shall provide multiple definitions for a given word.
+
+**2.2.1.2 Antonym**
+
+The system shall provide antonyms for a given word.
+
+**2.2.1.3 Synonym**
+
+The system shall provide synonyms for a given word.
+
+### 2.3 User Manual
+* Open browser
+* Visit homepage
+* Select one of the choices: Definition, Synonym, Antonym
+* Write the word to the search box
+* Press submit button
+
