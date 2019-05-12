@@ -29,7 +29,7 @@ The system shall provide similar words for a given word.
 
 The system shall provide synonym words for a given word.
 
-**2.2.1.5 Example**
+**2.2.1.6 Example**
 
 The system shall provide example sentences of a given word.
 
