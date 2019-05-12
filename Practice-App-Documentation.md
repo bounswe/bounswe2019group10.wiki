@@ -21,6 +21,10 @@ The system shall provide antonyms for a given word.
 
 The system shall provide synonyms for a given word.
 
+**2.2.1.3 Similar To**
+
+The system shall provide similar words for a given word.
+
 ### 2.3 User Manual
 * Open browser
 * Visit homepage
