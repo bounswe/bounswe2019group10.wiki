@@ -1,6 +1,6 @@
 ## 1. Source Code and the Deployed System
 ### 1.1 Source Code : [practice-app](https://github.com/bounswe/bounswe2019group10/tree/master/practice-app)
-### 1.2 Deployed System : 
+### 1.2 Deployed System : http://172.104.144.149:8786
 
 ## 2. Documentation
 ### 2.1 Brief Description of Software
