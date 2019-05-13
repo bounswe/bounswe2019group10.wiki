@@ -36,7 +36,7 @@ The system shall provide the frequency score of a given word.
 ### 2.3 User Manual
 * Open browser
 * Visit homepage
-* Select one of the choices: Definition, Synonym, Antonym, Similar, Example
+* Select one of the choices: Definition, Synonym, Antonym, Similar, Example, Frequency
 * Write the word to the search box
 * Press submit button
 
