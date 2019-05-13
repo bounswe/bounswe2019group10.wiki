@@ -29,6 +29,10 @@ The system shall provide similar words for a given word.
 
 The system shall provide example sentences of a given word.
 
+**2.2.1.6 Frequency**
+
+The system shall provide the frequency score of a given word.
+
 ### 2.3 User Manual
 * Open browser
 * Visit homepage
