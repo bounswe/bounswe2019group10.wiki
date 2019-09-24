@@ -32,6 +32,8 @@
 * [Nevzat Ersoy](https://github.com/bounswe/bounswe2019group10/wiki/nevzatersoy)
 * [Sümeyra Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/sumeyrayilmaz)
 * [Kaan Dura](https://github.com/bounswe/bounswe2019group10/wiki/kaandura)
+* [A.Selim Karaduman](https://github.com/bounswe/bounswe2019group10/wiki/selimkaraduman)
+
 
 ## :broken_heart: Former Members
 
