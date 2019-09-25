@@ -46,9 +46,9 @@
 | Yavuz Demir | Revision of the mockups | 23.59, 29.09.2019 |
 | Murat Buldu | Updating the project plan | 23.59, 29.09.2019 |
 | Fahri Can Şanlı | Revision of the requirements | 23.59, 29.09.2019 |
-| Hasan Basri Balaban | Revision of the class diagrams | 23.59, 29.09.2019 |
+| Hasan Basri Balaban | Revision of the class diagrams and the project plan | 23.59, 29.09.2019 |
 | Melih Demir | Refining questions to be asked to the customer | 23.59, 29.09.2019 |
-| Sümeyra Yılmaz | Revision of the requirements and project plan | 23.59, 29.09.2019 |
+| Sümeyra Yılmaz | Refining questions to be asked to the customer | 23.59, 29.09.2019 |
 | Selim Karaduman | Review of the Github project and creating own wiki page | 23.59, 29.09.2019 |
 | Hatice Melike Ecevit |  Review of the Github project and creating own wiki page | 23.59, 29.09.2019 |
 | Burak Tepedelen | Review of the Github project and creating own wiki page | 23.59, 29.09.2019 |
