@@ -7,7 +7,7 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2019group10/wiki/Class-Diagram)
 * [Project Plan](https://github.com/bounswe/bounswe2019group10/wiki/Project-Plan)
 
-## :memo: Meetings Notes
+## :memo: Meetings Notes CmpE 352
 * [Customer Meetings](https://github.com/bounswe/bounswe2019group10/wiki/Customer-Meetings)
 * [Meeting 1 - 14.02.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-1---14.02.2019)
 * [Meeting 2 - 18.02.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-2---18.02.2019)
@@ -21,6 +21,9 @@
 * [Meeting 10 - 15.04.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-10---15.04.2019)
 * [Meeting 11 - 29.04.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-11---29.04.2019)
 * [Meeting 12 - 06.05.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-12---06.05.2019)
+
+## :memo: Meetings Notes CmpE451
+
 * [Meeting 13 - 25.09.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-13-25.09.2019)
 
 ## :house_with_garden: Group Members
