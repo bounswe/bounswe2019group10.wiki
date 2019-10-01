@@ -36,7 +36,7 @@
 * [Sümeyra Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/sumeyrayilmaz)
 * [A.Selim Karaduman](https://github.com/bounswe/bounswe2019group10/wiki/selimkaraduman)
 * [Hatice Melike Ecevit](https://github.com/bounswe/bounswe2019group10/wiki/Hatice-Melike-Ecevit)
-
+* [Burak Tepedelen](https://github.com/bounswe/bounswe2019group10/wiki/burak-tepedelen)
 
 
 ## :broken_heart: Former Members
