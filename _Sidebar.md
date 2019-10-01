@@ -34,7 +34,7 @@
 * [Sümeyra Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/sumeyrayilmaz)
 * [Kaan Dura](https://github.com/bounswe/bounswe2019group10/wiki/kaandura)
 * [A.Selim Karaduman](https://github.com/bounswe/bounswe2019group10/wiki/selimkaraduman)
-* [A.Selim Karaduman](https://github.com/bounswe/bounswe2019group10/wiki/Hatice-Melike-Ecevit)
+* [Hatice Melike Ecevit](https://github.com/bounswe/bounswe2019group10/wiki/Hatice-Melike-Ecevit)
 
 
 
