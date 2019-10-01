@@ -1,0 +1,7 @@
+ # About me
+Hi there, I am Hatice. I am a senior student here at Bogazici University Computer Engineering Department.
+
+## Some useful contact information
+* [Here's](https://github.com/haticemelikeecevit) a link to my github account.
+* [LinkedIn](https://www.linkedin.com/in/hatice-melike-ecevit/)
+* E-mail: melikeecevit@hotmail.com
