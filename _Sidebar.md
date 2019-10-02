@@ -25,6 +25,8 @@
 ## :memo: Meetings Notes CmpE451
 
 * [Meeting 13 - 25.09.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-13-25.09.2019)
+* [Meeting 13 - 25.09.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-14---02.10.2019)
+
 
 ## :house_with_garden: Group Members
 
