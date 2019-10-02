@@ -44,6 +44,7 @@
 * Abdurrahman Emre Yılmaz
 * İsmet Sarı
 * Erdinç Oğuz
+* Kaan Dura
 
 ## 📋 Project Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2019group10/wiki/Communication-Plan)
