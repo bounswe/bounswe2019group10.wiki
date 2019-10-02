@@ -7,7 +7,7 @@ Welcome to the bounswe2019group10 wiki!
 * [Burak Tepedelen](https://github.com/bounswe/bounswe2019group10/wiki/buraktepedelen)
 
 ## Backend Team
-* [Yavuz Demir](https://github.com/bounswe/bounswe2019group10/wiki/yavuzdemir) (communicator)
+* [Yavuz Demir](https://github.com/bounswe/bounswe2019group10/wiki/yavuzdemir)
 * [Hatice Melike Ecevit](https://github.com/bounswe/bounswe2019group10/wiki/Hatice-Melike-Ecevit)
 * [A.Selim Karaduman](https://github.com/bounswe/bounswe2019group10/wiki/selimkaraduman)
 
