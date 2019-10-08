@@ -48,6 +48,6 @@
 | Burak Tepedelen | Login, sign up for frontend | 23.59, 6.10.2019 |
 | Murat Buldu | Opening page for frontend | 23.59, 6.10.2019 |
 | Hasan Basri Balaban | Home and profile page | 23.59, 6.10.2019 |
-| Fahri Can Şanlı | Login, sign up for Android | 23.59, 6.10.2019 |
-| Melih Demir | Opening page for Android | 23.59, 6.10.2019 |
-| Sümeyra Yılmaz | Home and profile page for Android | 23.59, 6.10.2019 |
+| Fahri Can Şanlı | Sign up/Get Started page for Android | 23.59, 6.10.2019 |
+| Melih Demir | Profile page for Android | 23.59, 6.10.2019 |
+| Sümeyra Yılmaz | Home and login page for Android | 23.59, 6.10.2019 |
