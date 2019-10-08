@@ -43,7 +43,7 @@
 | Person      | Action Item | Deadline   |
 |-------------|-------------|------------|
 | Yavuz Demir | Login and sign up functions for backend | 23.59, 6.10.2019 |
-| Selim Karaduman | Profile functions for backend | 23.59, 6.10.2019 |
+| Selim Karaduman | Authentication for backend | 23.59, 6.10.2019 |
 | Hatice Melike Ecevit |  Necessary tables for login and sign up will be created | 23.59, 6.10.2019 |
 | Burak Tepedelen | Login, sign up for frontend | 23.59, 6.10.2019 |
 | Murat Buldu | Opening page for frontend | 23.59, 6.10.2019 |
