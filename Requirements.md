@@ -29,7 +29,7 @@
 * **1.1.1 Guest Users**
   * **1.1.1.1.**  Guest users shall be able to sign up anytime in the site.
   * **1.1.1.2.**  Guest users shall be able to see a tutorial on each language.
-  * **1.1.1.3.**  Guest users shall be able to see options to sync with Facebook.
+  * **1.1.1.3.**  Guest users shall be able to see options to sync with Google.
   * **1.1.1.4.**  Guest users shall be able to use search mechanism.
   * **1.1.1.5.**  Guest users shall not be able to start to learn a language.
   * **1.1.1.6.**  Guest users shall not post any comments. 
@@ -67,11 +67,11 @@
 
 * **1.2.1. Sign Up**
   * **1.2.1.1** The users shall be able to sign up by providing a unique username, an appropriate password and a valid email any time.
-  * **1.2.1.2** The users shall be able to sign up via Facebook.
+  * **1.2.1.2** The users shall be able to sign up via Google.
 
 * **1.2.2. Sign In**
   * **1.2.2.1** The users shall be able to sign in anytime by using username-password pair or email-password pair.
-  * **1.2.1.2** The users shall be able to sign in via Facebook if they signed up via Facebook.
+  * **1.2.1.2** The users shall be able to sign in via Google if they signed up via Google.
 
 </details>
 <br>
