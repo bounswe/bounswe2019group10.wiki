@@ -106,18 +106,6 @@
 
 </details>
 <br>
-
-<details>
-<summary><strong>1.5. Recommendation and Contribution</strong></summary>
-
-* **1.5.1.** The users shall be able to add new learning materials to the website/Mobile app.
-* **1.5.2.** The users who are on advance level or above advance level on the target language shall be able to approve other users' requests to add new learning materials to target language. If they do not see fit the contents they shall be able to reject contents which are presented.
-* **1.5.3.** The users shall be able to recommend new learning materials to the website/Mobile app.
-* **1.5.4.** Multiple users who are on advance level or above advance level on the language that the material presented shall be able to vote for the material.
-
-</details>
-<br>
-
 </ul>
 
 * ### 2. System Requirements
@@ -127,7 +115,7 @@
 <summary><strong>2.1. Search</strong></summary>
 <br>
 
-* **2.1.1.** System shall provide a search algorithm through keywords and show the related content.
+* **2.1.1.** System shall provide a search algorithm through keywords and show the related content and users.
 * **2.1.2.** System shall provide semantic search by an algorithm that selects materials by topic, type, difficulty and scope, and show the related content.
 
 </details>
@@ -137,7 +125,7 @@
 <summary><strong>2.2. Recommendation</strong></summary>
 <br>
 
-* **2.2.1.** System shall recommend experts, writing contents, learning materials, etc. 
+* **2.2.1.** System shall recommend writing contents, learning materials, and users to send review.
 
 </details>
 <br>
@@ -174,7 +162,7 @@
 <summary><strong>2.6. Notifications</strong></summary>
 <br>
 
-* **2.6.1.** System shall send notifications to the user when the user gets a message, a feedback from an expert or a comment about herself/himself.
+* **2.6.1.** System shall send notifications to the user when the user gets a message, a feedback from an review or a comment about herself/himself.
 
 </details>
 <br>
@@ -192,6 +180,8 @@
   * 1.1.1.  Chrome browser version 63 and up.
   * 1.1.2.  Firefox browser version 58 and up.
   * 1.1.3.  Opera browser version 50 and up.
+
+* **1.2 The system shall have an Android application.**
 
 </details>
 <br>
