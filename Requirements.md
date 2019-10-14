@@ -29,12 +29,11 @@
 * **1.1.1 Guest Users**
   * **1.1.1.1.**  Guest users shall be able to sign up anytime in the site.
   * **1.1.1.2.**  Guest users shall be able to see a tutorial on each language.
-  * **1.1.1.3.**  Guest users shall be able to view user profile pages with limited information such as their learning progress, when users started their courses, etc.
-  * **1.1.1.4.**  Guest users shall be able to see options to sync with Linkedin, Facebook, etc.
-  * **1.1.1.5.**  Guest users shall be able to use search mechanism.
-  * **1.1.1.6.**  Guest users shall not be able to start to learn a language.
-  * **1.1.1.7.**  Guest users shall not post any comments. 
-  * **1.1.1.8.**  Guest users shall not recommend learning material to be added.
+  * **1.1.1.3.**  Guest users shall be able to see options to sync with Facebook.
+  * **1.1.1.4.**  Guest users shall be able to use search mechanism.
+  * **1.1.1.5.**  Guest users shall not be able to start to learn a language.
+  * **1.1.1.6.**  Guest users shall not post any comments. 
+  * **1.1.1.7.**  Guest users shall not recommend learning material to be added.
  
 * **1.1.2 Admin Users**
   * **1.1.2.1.**  Admin users shall be able to block or remove any registered user.
@@ -45,20 +44,20 @@
   * **1.1.3.1.** Users shall be able to view the progress of the other users that are interacted with through a writing assignment or communication mechanism(message).
   * **1.1.3.2.** Users shall be found on the search bar. 
   * **1.1.3.3.** Users shall be able to learn as much new languages as they want. 
-  * **1.1.3.4.** Users shall post comments to writing materials that they receive from student users.
+  * **1.1.3.4.** Users shall post comments to writing materials that they receive from other users.
   * **1.1.3.5.** Users shall be able to annotate writing exercises.
   * **1.1.3.6.** Users shall be able to select a language to learn.
   * **1.1.3.7.** Users shall be able to learn multiple languages simultaneously.
   * **1.1.3.8.** Users shall be able to select another user for assigning the writing exercise to be evaluated.
   * **1.1.3.9** Users shall be able to use materials which are presented for their current level and materials from previous levels.
   * **1.1.3.10** Users shall be able to see their completed tasks, number of wrong-correct answers, completed percent of the course.
-  * **1.1.3.11** Users shall be able to search the content they are looking. This can be an expert or a language specific writing on a topic.
+  * **1.1.3.11** Users shall be able to search the content they are looking. This can be a user or a language specific writing on a topic.
   * **1.1.3.12** Users shall be able to annotate images and texts.
   * **1.1.3.13** Student users shall be able to post comments to other users.
   * **1.1.3.14** Student users shall be able to rate other users according to a user's expertise, communication skills and timing.
-  * **1.1.3.15** Users shall be able to a learner and an expert simultaneously.
+  * **1.1.3.15** Users shall be able learn and evaluate others' writing exercises simultaneously.
   * **1.1.3.16** User can select one of the materials he prefers to do.
-  * **1.1.3.17** User can select the expert who will review his writing exercise.
+  * **1.1.3.17** User can select the user who will review his writing exercise.
   * **1.1.3.18** User can see the notifications after he logs in.
 </details>
 <br>
@@ -82,7 +81,7 @@
 
 * **1.3.1. Personal Information**
   * **1.3.1.1** The users shall have a profile page.
-  * **1.3.1.2** The users shall complete the profile by providing necessary informations such as name, surname and contact information. If a user possesses any experience with a language such as native, expert, beginner, etc, this information will also be appeared on the profile page.
+  * **1.3.1.2** The users shall have the option to add name and surname to his/her profile.
   * **1.3.1.3** The users shall be able to load a profile picture.
 
 * **1.3.2. Language Dashboard**
@@ -104,7 +103,6 @@
 
 * **1.4.1.** The users shall be able to send messages to each other if the receiver user accepts the sender's message.
 * **1.4.2.** The users shall get notifications when they get a message from other users if they have chosen to get notifications.
-* **1.4.3.** The users shall be able to block other users if they don't want to receive messages from them.
 
 </details>
 <br>
