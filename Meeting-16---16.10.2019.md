@@ -1,0 +1,58 @@
+
+# Meeting 16
+
+## Agenda
+1. Review of the customer meeting
+1. Milestone planning
+1. Quiz object design
+1. Checking errors of the current situation
+
+## Meeting Details
+
+| | |
+|-|-|
+| Meeting Time | 18.30 - 19.15 |
+| Location | CMPE Lounge |
+| Note Taker | Sümeyra Yılmaz |
+
+### Attendees
+* [x ] [Yavuz Demir](https://github.com/bounswe/bounswe2019group10/wiki/yavuzdemir)
+* [x] [Murat Buldu](https://github.com/bounswe/bounswe2019group10/wiki/muratbuldu)
+* [x] [Fahri Can Şanlı](https://github.com/bounswe/bounswe2019group10/wiki/fahricansanli)
+* [x] [Hasan Basri Balaban](https://github.com/bounswe/bounswe2019group10/wiki/hasanbasribalaban)
+* [x] [Melih Demir](https://github.com/bounswe/bounswe2019group10/wiki/melihdemir)
+* [x] [Sümeyra Yılmaz](https://github.com/bounswe/bounswe2019group10/wiki/sumeyrayilmaz)
+* [x] [Selim Karaduman](https://github.com/bounswe/bounswe2019group10/wiki/selimkaraduman)
+* [x] [Hatice Melike Ecevit](https://github.com/haticemelikeecevit)
+* [x] [Burak Tepedelen](https://github.com/burak-tepedelen)
+
+
+
+
+## Meeting Notes
+1. We decided how the multiple selection quiz will be structured and how the api will be designed. Quizzes will contain only one type of question. 
+1. We discussed how the documentation of the api will be.
+1. We handshaked about the necessary endpoints.
+1. Action flow through the system is decided.
+1. Corrections for milestone are decided.
+1. Scenarios for milestone decided.
+1. Log out will be added.
+1. Exams for levels will be added.
+
+
+
+## Action Items
+
+| Person      | Action Item | Deadline   |
+|-------------|-------------|------------|
+| Yavuz Demir | Backend code review  | 23.59, 21.10.2019 |
+| Selim Karaduman |  Backend corrections  | 23.59, 21.10.2019 |
+| Hatice Melike Ecevit |  Backend corrections  | 23.59, 21.10.2019 |
+| Burak Tepedelen |  Frontend corrections  | 23.59, 21.10.2019 |
+| Murat Buldu |  Frontend corrections  | 23.59, 21.10.2019 |
+| Hasan Basri Balaban |  Frontend code review  | 23.59, 21.10.2019 |
+| Fahri Can Şanlı | Android corrections | 23.59, 21.10.2019 |
+| Melih Demir | Android corrections | 23.59, 21.10.2019 |
+| Sümeyra Yılmaz | Android code review, update requirements | 23.59, 21.10.2019 |
+
+
