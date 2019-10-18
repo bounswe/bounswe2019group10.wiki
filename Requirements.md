@@ -30,10 +30,7 @@
   * **1.1.1.1.**  Guest users shall be able to sign up anytime in the site.
   * **1.1.1.2.**  Guest users shall be able to see a tutorial on each language.
   * **1.1.1.3.**  Guest users shall be able to see options to sync with Google.
-  * **1.1.1.4.**  Guest users shall be able to use search mechanism.
-  * **1.1.1.5.**  Guest users shall not be able to start to learn a language.
-  * **1.1.1.6.**  Guest users shall not post any comments. 
-  * **1.1.1.7.**  Guest users shall not recommend learning material to be added.
+  * **1.1.1.4.**  Guest users shall not be able to start to learn a language.
  
 * **1.1.2 Admin Users**
   * **1.1.2.1.**  Admin users shall be able to block or remove any registered user.
@@ -106,6 +103,15 @@
 
 </details>
 <br>
+
+<details>
+<summary><strong>1.5. Recommendation and Contribution</strong></summary>
+<br>
+
+* **1.5.1.** The users shall be able to recommend new learning materials to the system.
+
+</details>
+<br>
 </ul>
 
 * ### 2. System Requirements
@@ -125,7 +131,7 @@
 <summary><strong>2.2. Recommendation</strong></summary>
 <br>
 
-* **2.2.1.** System shall recommend writing contents, learning materials, and users to send review.
+* **2.2.1.** System shall recommend users to send review.
 
 </details>
 <br>
@@ -191,10 +197,9 @@
 <br>
 
 * **2.1** The system shall protect user passwords in a database using SHA-256 encryption.
-* **2.2** The system shall block sources that send more than 5 requests per second, to prevent DDoS attacks.
-* **2.3** The system shall check user queries against SQL injection attacks.
-* **2.4** User account email shall be unique.
-* **2.5** User account password shall be valid.
+* **2.2** The system shall check user queries against SQL injection attacks.
+* **2.3** User account email shall be unique.
+* **2.4** User account password shall be valid.
 
 </details>
 <br>
