@@ -51,7 +51,7 @@
 | Burak Tepedelen |  Frontend corrections  | 23.59, 21.10.2019 |
 | Murat Buldu |  Frontend corrections  | 23.59, 21.10.2019 |
 | Hasan Basri Balaban |  Frontend code review  | 23.59, 21.10.2019 |
-| Fahri Can Şanlı | Android corrections | 23.59, 21.10.2019 |
+| Fahri Can Şanlı | Refactoring and developing quiz page, storing token when user sings in or signs up | 23.59, 21.10.2019 |
 | Melih Demir | Android corrections | 23.59, 21.10.2019 |
 | Sümeyra Yılmaz | Android code review, update requirements | 23.59, 21.10.2019 |
 
