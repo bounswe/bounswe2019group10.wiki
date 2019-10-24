@@ -40,9 +40,9 @@
 
 | Person      | Action Item | Deadline   |
 |-------------|-------------|------------|
-| Yavuz Demir | Quiz for backend | 23.59, 13.10.2019 |
-| Selim Karaduman | Quiz for backend | 23.59, 13.10.2019 |
-| Hatice Melike Ecevit |  Quiz for backend | 23.59, 13.10.2019 |
+| Yavuz Demir | Authentication bugfix | 23.59, 13.10.2019 |
+| Selim Karaduman | Creation of necessary quiz and question classes for backend | 23.59, 13.10.2019 |
+| Hatice Melike Ecevit | Creation of quiz related tables such as questions and quizes | 23.59, 13.10.2019 |
 | Burak Tepedelen | Connecting backend to frontend | 23.59, 13.10.2019 |
 | Murat Buldu | Question page for frontend | 23.59, 13.10.2019 |
 | Hasan Basri Balaban | Revisions of the general look and profile page | 23.59, 13.10.2019 |
