@@ -45,9 +45,9 @@
 
 | Person      | Action Item | Deadline   |
 |-------------|-------------|------------|
-| Yavuz Demir | Backend code review  | 23.59, 21.10.2019 |
-| Selim Karaduman |  Backend corrections  | 23.59, 21.10.2019 |
-| Hatice Melike Ecevit |  Backend corrections  | 23.59, 21.10.2019 |
+| Yavuz Demir | Start of Unit Testing in backend  | 23.59, 21.10.2019 |
+| Selim Karaduman | Quiz score calculations  | 23.59, 21.10.2019 |
+| Hatice Melike Ecevit | Addition of language type | 23.59, 21.10.2019 |
 | Burak Tepedelen |  Frontend corrections  | 23.59, 21.10.2019 |
 | Murat Buldu |  Frontend corrections  | 23.59, 21.10.2019 |
 | Hasan Basri Balaban |  Frontend code review  | 23.59, 21.10.2019 |
