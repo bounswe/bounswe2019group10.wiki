@@ -48,9 +48,9 @@
 | Yavuz Demir | Start of Unit Testing in backend  | 23.59, 21.10.2019 |
 | Selim Karaduman | Quiz score calculations  | 23.59, 21.10.2019 |
 | Hatice Melike Ecevit | Addition of language type | 23.59, 21.10.2019 |
-| Burak Tepedelen |  Frontend corrections  | 23.59, 21.10.2019 |
-| Murat Buldu |  Frontend corrections  | 23.59, 21.10.2019 |
-| Hasan Basri Balaban |  Frontend code review  | 23.59, 21.10.2019 |
+| Burak Tepedelen |  Login/signup update in frontend  | 23.59, 21.10.2019 |
+| Murat Buldu |  Combining frontend pages  | 23.59, 21.10.2019 |
+| Hasan Basri Balaban |  Home page update in frontend  | 23.59, 21.10.2019 |
 | Fahri Can Şanlı | Refactoring and developing quiz page, storing token when user sings in or signs up | 23.59, 21.10.2019 |
 | Melih Demir | Connect profile page with backend | 23.59, 21.10.2019 |
 | Sümeyra Yılmaz | Create quiz score page and connect it with backend, logout, update requirements | 23.59, 21.10.2019 |
