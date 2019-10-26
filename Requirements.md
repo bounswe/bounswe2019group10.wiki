@@ -51,11 +51,10 @@
   * **1.1.3.11** Users shall be able to search the content they are looking. This can be a user or a language specific writing on a topic.
   * **1.1.3.12** Users shall be able to annotate images and texts.
   * **1.1.3.13** Student users shall be able to post comments to other users.
-  * **1.1.3.14** Student users shall be able to rate other users according to a user's expertise, communication skills and timing.
-  * **1.1.3.15** Users shall be able learn and evaluate others' writing exercises simultaneously.
-  * **1.1.3.16** User can select one of the materials he prefers to do.
-  * **1.1.3.17** User can select the user who will review his writing exercise.
-  * **1.1.3.18** User can see the notifications after he logs in.
+  * **1.1.3.14** Users shall be able learn and evaluate others' writing exercises simultaneously.
+  * **1.1.3.15** User can select one of the materials he prefers to do.
+  * **1.1.3.16** User can select the user who will review his writing exercise.
+  * **1.1.3.17** User can see the notifications after he logs in.
 </details>
 <br>
 
