@@ -58,6 +58,9 @@
 * [Milestone - 2](https://github.com/bounswe/bounswe2019group10/blob/master/deliverables/CmpE352___Group10___Milestone_2.pdf)
 * [Practice App Documentation](https://github.com/bounswe/bounswe2019group10/wiki/Practice-App-Documentation)
 
+## 📋 CmpE 451 Deliverables
+* [Milestone - 1](https://github.com/bounswe/bounswe2019group10/blob/master/deliverables/M1-Group10.pdf)
+
 ## :open_file_folder: Documents
 * [GitHub and Repository Researches](https://github.com/bounswe/bounswe2019group10/wiki/GitHub-&-Repository-Researches)
 
