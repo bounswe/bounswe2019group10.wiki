@@ -38,22 +38,20 @@
  
 * **1.1.3 Registered Users**
   * **1.1.3.1.** Users shall be able to view the progress of the other users that are interacted with through a writing assignment or communication mechanism(message).
-  * **1.1.3.2.** Users shall be found on the search bar. 
   * **1.1.3.3.** Users shall be able to learn as much new languages as they want. 
   * **1.1.3.4.** Users shall post comments to writing materials that they receive from other users.
-  * **1.1.3.5.** Users shall be able to annotate writing exercises.
-  * **1.1.3.6.** Users shall be able to select a language to learn.
-  * **1.1.3.7.** Users shall be able to learn multiple languages simultaneously.
-  * **1.1.3.8.** Users shall be able to select another user for assigning the writing exercise to be evaluated.
-  * **1.1.3.9** Users shall be able to use materials which are presented for their current level and materials from previous levels.
-  * **1.1.3.10** Users shall be able to see their completed tasks, number of wrong-correct answers, completed percent of the course.
-  * **1.1.3.11** Users shall be able to search the content they are looking. This can be a user or a language specific writing on a topic.
-  * **1.1.3.12** Users shall be able to annotate images and texts.
-  * **1.1.3.13** Student users shall be able to post comments to other users.
-  * **1.1.3.14** Users shall be able learn and evaluate others' writing exercises simultaneously.
-  * **1.1.3.15** User can select one of the materials he prefers to do.
-  * **1.1.3.16** User can select the user who will review his writing exercise.
-  * **1.1.3.17** User can see the notifications after he logs in.
+  * **1.1.3.5.** Users shall be able to select a language to learn.
+  * **1.1.3.6.** Users shall be able to learn multiple languages simultaneously.
+  * **1.1.3.7.** Users shall be able to select another user for assigning the writing exercise to be evaluated.
+  * **1.1.3.8** Users shall be able to use materials which are presented for their current level and materials from previous levels.
+  * **1.1.3.9** Users shall be able to see their completed tasks, number of wrong-correct answers, completed percent of the course.
+  * **1.1.3.10** Users shall be able to search the content they are looking. This can be a user or a language specific writing on a topic.
+  * **1.1.3.11** Users shall be able to annotate images and texts.
+  * **1.1.3.12** Users shall be able to post comments to other users.
+  * **1.1.3.13** Users shall be able to learn and evaluate others' writing exercises simultaneously.
+  * **1.1.3.14** Users shall be able to select one of the materials he prefers to do.
+  * **1.1.3.15** Users shall be able to select the user who will review his writing exercise.
+  * **1.1.3.16** Users shall be able to see the notifications after he logs in.
 </details>
 <br>
 
@@ -119,8 +117,8 @@
 <summary><strong>2.1. Search</strong></summary>
 <br>
 
-* **2.1.1.** System shall provide a search algorithm through keywords and show the related content and users.
-* **2.1.2.** System shall provide semantic search by an algorithm that selects materials by topic, type, difficulty and scope, and show the related content.
+* **2.1.1.** System shall provide a search mechanism through keywords and show the related content and users.
+* **2.1.2.** System shall provide a semantic search mechanism that selects materials by topic, type, difficulty and scope, and show the related content.
 
 </details>
 <br>
@@ -129,7 +127,7 @@
 <summary><strong>2.2. Recommendation</strong></summary>
 <br>
 
-* **2.2.1.** System shall recommend users to send review.
+* **2.2.1.** The system shall provide a recommendation mechanism to recommend users as potential evaluators of a writing exercise.
 
 </details>
 <br>
