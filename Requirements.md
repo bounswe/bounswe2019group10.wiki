@@ -29,8 +29,7 @@
 * **1.1.1 Guest Users**
   * **1.1.1.1.**  Guest users shall be able to sign up anytime in the site.
   * **1.1.1.2.**  Guest users shall be able to see a tutorial on each language.
-  * **1.1.1.3.**  Guest users shall be able to see options to sync with Google.
-  * **1.1.1.4.**  Guest users shall not be able to start to learn a language.
+  * **1.1.1.3.**  Guest users shall not be able to start to learn a language.
  
 * **1.1.2 Admin Users**
   * **1.1.2.1.**  Admin users shall be able to block or remove any registered user.
