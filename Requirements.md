@@ -28,30 +28,30 @@
 
 * **1.1.1 Guest Users**
   * **1.1.1.1.**  Guest users shall be able to sign up anytime in the site.
-  * **1.1.1.2.**  Guest users shall be able to see a tutorial on each language.
+  * **1.1.1.2.**  Guest users shall be able to see a limited part of a quiz, but shall not be able to finish it unless they sign up.
   * **1.1.1.3.**  Guest users shall not be able to start to learn a language.
  
 * **1.1.2 Admin Users**
-  * **1.1.2.1.**  Admin users shall be able to block or remove any registered user.
+  * **1.1.2.1.**  Admin users shall be able to block or remove any registered user' profile.
   * **1.1.2.2.**  Admin users shall be able to view messages between any users.
-  * **1.1.2.3.**  Admin users shall be able to view any student user's progress.
+  * **1.1.2.3.**  Admin users shall be able to view any other user's progress.
  
 * **1.1.3 Registered Users**
-  * **1.1.3.1.** Users shall be able to view the progress of the other users that are interacted with through a writing assignment or communication mechanism(message).
-  * **1.1.3.3.** Users shall be able to learn as much new languages as they want. 
-  * **1.1.3.4.** Users shall post comments to writing materials that they receive from other users.
-  * **1.1.3.5.** Users shall be able to select a language to learn.
-  * **1.1.3.6.** Users shall be able to learn multiple languages simultaneously.
-  * **1.1.3.7.** Users shall be able to select another user for assigning the writing exercise to be evaluated.
-  * **1.1.3.8** Users shall be able to use materials which are presented for their current level and materials from previous levels.
-  * **1.1.3.9** Users shall be able to see their completed tasks, number of wrong-correct answers, completed percent of the course.
-  * **1.1.3.10** Users shall be able to search the content they are looking. This can be a user or a language specific writing on a topic.
-  * **1.1.3.11** Users shall be able to annotate images and texts.
-  * **1.1.3.12** Users shall be able to post comments to other users.
-  * **1.1.3.13** Users shall be able to learn and evaluate others' writing exercises simultaneously.
-  * **1.1.3.14** Users shall be able to select one of the materials he prefers to do.
-  * **1.1.3.15** Users shall be able to select the user who will review his writing exercise.
-  * **1.1.3.16** Users shall be able to see the notifications after he logs in.
+  * **1.1.3.1.** Users shall be able to view the progress of the other users.
+  * **1.1.3.2.** Users shall be able to learn as much new languages as they want. 
+  * **1.1.3.3.** Users shall post comments to writing materials that they receive from other users.
+  * **1.1.3.4.** Users shall be able to select a language to learn.
+  * **1.1.3.5.** Users shall be able to learn multiple languages simultaneously.
+  * **1.1.3.6.** Users shall be able to select another user for assigning the writing exercise to be evaluated.
+  * **1.1.3.7** Users shall be able to use materials which are presented for their current level and materials from previous levels.
+  * **1.1.3.8** Users shall be able to see their completed tasks, number of wrong-correct answers, completed percent of the course.
+  * **1.1.3.9** Users shall be able to search the content they are looking. This can be a user or a language specific writing topic.
+  * **1.1.3.10** Users shall be able to annotate images and texts.
+  * **1.1.3.11** Users shall be able to post comments to other users.
+  * **1.1.3.12** Users shall be able to learn and evaluate others' writing exercises simultaneously.
+  * **1.1.3.13** Users shall be able to select one of the materials he prefers to do.
+  * **1.1.3.14** Users shall be able to select the user who will review his writing exercise.
+  * **1.1.3.15** Users shall be able to see the notifications after he logs in.
 </details>
 <br>
 
@@ -60,11 +60,9 @@
 
 * **1.2.1. Sign Up**
   * **1.2.1.1** The users shall be able to sign up by providing a unique username, an appropriate password and a valid email any time.
-  * **1.2.1.2** The users shall be able to sign up via Google.
 
 * **1.2.2. Sign In**
-  * **1.2.2.1** The users shall be able to sign in anytime by using username-password pair or email-password pair.
-  * **1.2.1.2** The users shall be able to sign in via Google if they signed up via Google.
+  * **1.2.2.1** The users shall be able to sign in with username-password pair or email-password pair.
 
 </details>
 <br>
@@ -83,9 +81,8 @@
   * **1.3.2.3** The users shall be able to drop any language course they started.
 
 * **1.3.3. Settings**
-  * **1.3.3.1** The users shall be able to change notifications preferences.
-  * **1.3.3.2** The users shall be able to change their passwords.
-  * **1.3.3.3** The users shall be able to delete their accounts permanently.
+  * **1.3.3.1** The users shall be able to change their passwords.
+  * **1.3.3.2** The users shall be able to delete their accounts permanently.
 
 </details>
 <br>
@@ -104,7 +101,7 @@
 <summary><strong>1.5. Recommendation and Contribution</strong></summary>
 <br>
 
-* **1.5.1.** The users shall be able to recommend new learning materials to the system.
+* **1.5.1.** The users shall be able to recommend new learning materials to the system, if it is approved by admins it will be added.
 
 </details>
 <br>
@@ -117,8 +114,7 @@
 <summary><strong>2.1. Search</strong></summary>
 <br>
 
-* **2.1.1.** System shall provide a search mechanism through keywords and show the related content and users.
-* **2.1.2.** System shall provide a semantic search mechanism that selects materials by topic, type, difficulty and scope, and show the related content.
+* **2.1.1.** System shall provide a semantic search mechanism through keywords that selects materials by topic, type, difficulty and scope, and show the related content and users.
 
 </details>
 <br>
@@ -128,15 +124,6 @@
 <br>
 
 * **2.2.1.** The system shall provide a recommendation mechanism to recommend users as potential evaluators of a writing exercise.
-
-</details>
-<br>
-
-<details>
-<summary><strong>2.3. Annotation</strong></summary> 
-<br>
-
-* **2.3.1.** System shall support the W3C Web Annotation Data Model. 
 
 </details>
 <br>
@@ -213,9 +200,17 @@
 <summary><strong>4. Reliability</strong></summary>
 <br>
 
-* **4.1** The database shall be backed up daily and weekly.
-* **4.2** The system should have monthly maintenance period of 3 hours.
-* **4.3** The system shall recover fully from a crash in at most 24 hours.
+* **4.1** The system should have monthly maintenance period of 3 hours.
+* **4.2** The system shall recover fully from a crash in at most 24 hours.
+
+</details>
+<br>
+
+<details>
+<summary><strong>5. Annotation</strong></summary> 
+<br>
+
+* **5.1** System shall support the W3C Web Annotation Data Model. 
 
 </details>
 <br>
