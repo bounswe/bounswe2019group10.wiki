@@ -129,29 +129,29 @@
 <br>
 
 <details>
-<summary><strong>2.4. Account</strong></summary>
+<summary><strong>2.3. Account</strong></summary>
 <br>
 
-* **2.4.1.** System shall have a hide option to allow users to disable sharing functionality of their profile pages.
+* **2.3.1.** System shall have a hide option to allow users to disable sharing functionality of their profile pages.
 
 
 </details>
 <br>
 
 <details>
-<summary><strong>2.5. Learning Material</strong></summary>
+<summary><strong>2.4. Learning Material</strong></summary>
 <br>
 
-* **2.5.1.** System shall have learning materials for English, French, German and Spanish languages and if any new language is added, new materials will come along with the addition.
+* **2.4.1.** System shall have learning materials for English, French, German and Spanish languages and if any new language is added, new materials will come along with the addition.
 
 </details>
 <br>
 
 <details>
-<summary><strong>2.6. Notifications</strong></summary>
+<summary><strong>2.5. Notifications</strong></summary>
 <br>
 
-* **2.6.1.** System shall send notifications to the user when the user gets a message, a feedback from an review or a comment about herself/himself.
+* **2.5.1.** System shall send notifications to the user when the user gets a message, a feedback from an review or a comment about herself/himself.
 
 </details>
 <br>
