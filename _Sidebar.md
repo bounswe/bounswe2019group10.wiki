@@ -62,6 +62,7 @@
 
 ## 📋 CmpE 451 Deliverables
 * [Milestone - 1](https://github.com/bounswe/bounswe2019group10/blob/master/deliverables/CmpE451_Milestone1.pdf)
+* [Milestone - 2](https://github.com/bounswe/bounswe2019group10/blob/master/deliverables/CmpE451_Milestone2.pdf)
 
 ## :open_file_folder: Documents
 * [GitHub and Repository Researches](https://github.com/bounswe/bounswe2019group10/wiki/GitHub-&-Repository-Researches)
