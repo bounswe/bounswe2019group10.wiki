@@ -6,7 +6,8 @@
 1. Questions about notification
 1. Image upload mechanism (How should backend and frontend communicate on this matter)
 1. Question about annotations made on writing
-1. Upload image to writing exercise as a answer text.
+1. Upload image to writing exercise as an answer text.
+1. Take recommendation from users on writing topic 
 1. Discuss about annotations made on images
 1. General talk about responses came from backend. 
 1. Hide/Delete user functionalities.
