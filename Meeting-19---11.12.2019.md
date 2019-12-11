@@ -6,6 +6,7 @@
 1. Questions about notification
 1. Image upload mechanism (How should backend and frontend communicate on this matter)
 1. Question about annotations made on writing
+1. Upload image to writing exercise as a answer text.
 1. Discuss about annotations made on images
 1. General talk about responses came from backend. 
 1. Hide/Delete user functionalities.
@@ -34,7 +35,7 @@
 
 
 ## Meeting Notes
-1. X
+1. Update on annotation response model to include creators username and creation/update date.
 1. X
 1. X
 1. X 
