@@ -31,6 +31,7 @@
 * [Meeting 17 - 13.11.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-17-13.11.2019)
 * [Meeting 18 - 20.11.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-18---20.11.2019)
 * [Frontend Meeting - 27.11.2019](https://github.com/bounswe/bounswe2019group10/wiki/Frontend-Meeting---27.11.2019)
+* [Meeting 19 - 11.12.2019](https://github.com/bounswe/bounswe2019group10/wiki/Meeting-19---11.12.2019)
 
 ## :house_with_garden: Group Members
 
