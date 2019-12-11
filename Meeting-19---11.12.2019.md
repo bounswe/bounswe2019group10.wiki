@@ -7,11 +7,12 @@
 1. Image upload mechanism (How should backend and frontend communicate on this matter)
 1. Question about annotations made on writing
 1. Upload image to writing exercise as an answer text.
-1. Take recommendation from users on writing topic 
+1. Take recommendation from users on writing topic
 1. Discuss about annotations made on images
-1. General talk about responses came from backend. 
-1. Hide/Delete user functionalities.
-1. Analysis of requirements 
+1. User stats
+1. Hide user profile.
+1. Analysis of requirements
+1. General talk about responses came from backend.
 
 ## Meeting Details
 
@@ -37,7 +38,7 @@
 
 ## Meeting Notes
 1. Update on annotation response model to include creators username and creation/update date.
-1. X
+1. Users shall be able to see other user's writings. (Endpoint required)
 1. X
 1. X 
 
