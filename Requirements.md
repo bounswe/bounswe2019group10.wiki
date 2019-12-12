@@ -39,19 +39,21 @@
 * **1.1.3 Registered Users**
   * **1.1.3.1.** Users shall be able to view the progress of the other users.
   * **1.1.3.2.** Users shall be able to learn as much new languages as they want. 
-  * **1.1.3.3.** Users shall post comments to writing materials that they receive from other users.
-  * **1.1.3.4.** Users shall be able to select a language to learn.
-  * **1.1.3.5.** Users shall be able to learn multiple languages simultaneously.
-  * **1.1.3.6.** Users shall be able to select another user for assigning the writing exercise to be evaluated.
-  * **1.1.3.7** Users shall be able to use materials which are presented for their current level and materials from previous levels.
-  * **1.1.3.8** Users shall be able to see their completed tasks, number of wrong-correct answers, completed percent of the course.
-  * **1.1.3.9** Users shall be able to search the content they are looking. This can be a user or a language specific writing topic.
-  * **1.1.3.10** Users shall be able to annotate images and texts.
-  * **1.1.3.11** Users shall be able to post comments to other users.
-  * **1.1.3.12** Users shall be able to learn and evaluate others' writing exercises simultaneously.
-  * **1.1.3.13** Users shall be able to select one of the materials he prefers to do.
-  * **1.1.3.14** Users shall be able to select the user who will review his writing exercise.
-  * **1.1.3.15** Users shall be able to see the notifications after he logs in.
+  * **1.1.3.3.** Users shall be take quizzes or writing exercises for a selected language.
+  * **1.1.3.4.** Users shall be able to take a writing exercise via writing it on a text-box or upload an image of a writing. 
+  * **1.1.3.5.** Users shall post comments to writing materials that they receive from other users.
+  * **1.1.3.6.** Users shall be able to select a language to learn.
+  * **1.1.3.7.** Users shall be able to learn multiple languages simultaneously.
+  * **1.1.3.8.** Users shall be able to select another user for assigning the writing exercise to be evaluated.
+  * **1.1.3.9** Users shall be able to use materials which are presented for their current level and materials from previous levels.
+  * **1.1.3.10** Users shall be able to see their completed tasks, number of wrong-correct answers, completed percent of the course.
+  * **1.1.3.11** Users shall be able to search the content they are looking. This can be a user or a language specific writing topic.
+  * **1.1.3.12** Users shall be able to annotate images and texts.
+  * **1.1.3.13** Users shall be able to post comments to other users.
+  * **1.1.3.14** Users shall be able to learn and evaluate others' writing exercises simultaneously.
+  * **1.1.3.15** Users shall be able to select one of the materials he prefers to do.
+  * **1.1.3.16** Users shall be able to select the user who will review his writing exercise.
+  * **1.1.3.17** Users shall be able to see the notifications after he logs in.
 </details>
 <br>
 
@@ -169,9 +171,9 @@
   * 1.1.1.  Chrome browser version 63 and up.
   * 1.1.2.  Firefox browser version 58 and up.
   * 1.1.3.  Opera browser version 50 and up.
-
+ 
 * **1.2 The system shall have an Android application.**
-
+  * 1.2.1.  Min API level for the application is 17(Android 4.2).
 </details>
 <br>
 
