@@ -100,10 +100,11 @@
 <br>
 
 <details>
-<summary><strong>1.5. Recommendation and Contribution</strong></summary>
+<summary><strong>1.5. Recommendation, Contribution and Report</strong></summary>
 <br>
 
 * **1.5.1.** The users shall be able to recommend new learning materials to the system, if it is approved by admins it will be added.
+* **1.5.2.** The users shall be able to report a user with a necessary reason, admins will be examined this report in detail then take an action.
 
 </details>
 <br>
@@ -131,29 +132,19 @@
 <br>
 
 <details>
-<summary><strong>2.3. Account</strong></summary>
+<summary><strong>2.3. Learning Material</strong></summary>
 <br>
 
-* **2.3.1.** System shall have a hide option to allow users to disable sharing functionality of their profile pages.
-
+* **2.3.1.** System shall have learning materials for English, French, German and Spanish languages and if any new language is added, new materials will come along with the addition.
 
 </details>
 <br>
 
 <details>
-<summary><strong>2.4. Learning Material</strong></summary>
+<summary><strong>2.4. Notifications</strong></summary>
 <br>
 
-* **2.4.1.** System shall have learning materials for English, French, German and Spanish languages and if any new language is added, new materials will come along with the addition.
-
-</details>
-<br>
-
-<details>
-<summary><strong>2.5. Notifications</strong></summary>
-<br>
-
-* **2.5.1.** System shall send notifications to the user when the user gets a message, a feedback from an review or a comment about herself/himself.
+* **2.4.1.** System shall send notifications to the user when the user gets a message, a feedback from an review or a comment about herself/himself.
 
 </details>
 <br>
