@@ -1,5 +1,6 @@
 Welcome to the bounswe2019group10 wiki!
-[Here's](https://drive.google.com/file/d/1qVoLCOh7hOGZ5eeigaINL7A9MyalGCBi/view?usp=sharing)'s our user and system manual.
+
+[Here's](https://drive.google.com/file/d/1qVoLCOh7hOGZ5eeigaINL7A9MyalGCBi/view?usp=sharing) our user and system manual.
 
 ## Frontend Team 
 * [Murat Buldu](https://github.com/bounswe/bounswe2019group10/wiki/muratbuldu)
